@@ -181,6 +181,8 @@ struct ContentView: View {
                 availableSkus: availableSkus,
                 pickupInfo: pickupInfo,
                 preferredSKUs: preferredSkus,
+                customSku: search.customSkuData?.sku,
+                customSkuNickname: search.customSkuData?.nickname,
                 productURL: { loader.watchProductURL(for: $0, country: country) },
                 categoryURL: { loader.watchCategoryURL(for: country, sourcePage: search.token) },
                 showPDPPreview: true
@@ -194,6 +196,8 @@ struct ContentView: View {
                 availableSkus: availableSkus,
                 pickupInfo: pickupInfo,
                 preferredSKUs: preferredSkus,
+                customSku: search.customSkuData?.sku,
+                customSkuNickname: search.customSkuData?.nickname,
                 productURL: { loader.phoneProductURL(for: $0, country: country) },
                 categoryURL: { loader.phonePDPBaseURL(for: country, sourcePage: search.token) },
                 showPDPPreview: true
@@ -207,6 +211,8 @@ struct ContentView: View {
                 availableSkus: availableSkus,
                 pickupInfo: pickupInfo,
                 preferredSKUs: preferredSkus,
+                customSku: search.customSkuData?.sku,
+                customSkuNickname: search.customSkuData?.nickname,
                 productURL: { _ in nil },
                 categoryURL: { JSONCatalogMac.pdpBaseURL(for: country, sourcePage: search.token) },
                 showPDPPreview: false
@@ -220,6 +226,8 @@ struct ContentView: View {
                 availableSkus: availableSkus,
                 pickupInfo: pickupInfo,
                 preferredSKUs: preferredSkus,
+                customSku: search.customSkuData?.sku,
+                customSkuNickname: search.customSkuData?.nickname,
                 productURL: { _ in nil },
                 categoryURL: { JSONCatalogiPad.pdpBaseURL(for: country, sourcePage: search.token) },
                 showPDPPreview: false
@@ -233,6 +241,8 @@ struct ContentView: View {
                 availableSkus: availableSkus,
                 pickupInfo: pickupInfo,
                 preferredSKUs: preferredSkus,
+                customSku: search.customSkuData?.sku,
+                customSkuNickname: search.customSkuData?.nickname,
                 productURL: { _ in nil },
                 categoryURL: { JSONCatalogAirPods.pdpBaseURL(for: country, sourcePage: search.token) },
                 showPDPPreview: false
@@ -246,6 +256,8 @@ struct ContentView: View {
                 availableSkus: availableSkus,
                 pickupInfo: pickupInfo,
                 preferredSKUs: preferredSkus,
+                customSku: search.customSkuData?.sku,
+                customSkuNickname: search.customSkuData?.nickname,
                 productURL: { _ in nil },
                 categoryURL: { JSONCatalogHomePod.pdpBaseURL(for: country, sourcePage: search.token) },
                 showPDPPreview: false
@@ -259,6 +271,8 @@ struct ContentView: View {
                 availableSkus: availableSkus,
                 pickupInfo: pickupInfo,
                 preferredSKUs: preferredSkus,
+                customSku: search.customSkuData?.sku,
+                customSkuNickname: search.customSkuData?.nickname,
                 productURL: { _ in nil },
                 categoryURL: { JSONCatalogAVP.pdpBaseURL(for: country, sourcePage: search.token) },
                 showPDPPreview: false

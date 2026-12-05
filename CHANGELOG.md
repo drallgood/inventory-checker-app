@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Fixed
+
+- Custom SKUs now appear in inventory results. Previously a custom SKU was fetched but never rendered because the results list only displayed SKUs from the product catalog.
+
 ## 3.0.0
 
 First stable release of the 3.0 rewrite.

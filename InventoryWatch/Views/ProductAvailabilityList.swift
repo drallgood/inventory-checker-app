@@ -13,10 +13,40 @@ struct ProductAvailabilityList: View {
     let availableSkus: Set<String>
     let pickupInfo: [String: (count: Int, quote: String?)]
     let preferredSKUs: Set<String>
+    let customSku: String?
+    let customSkuNickname: String?
     let productURL: (String) -> URL?
     let categoryURL: () -> URL?
     let showPDPPreview: Bool
     @AppStorage("useLargeText") private var useLargeText: Bool = false
+
+    private var effectiveCustomSku: String? {
+        guard let trimmed = customSku?.trimmingCharacters(in: .whitespacesAndNewlines),
+              trimmed.isEmpty == false else { return nil }
+        return trimmed
+    }
+
+    private func displayName(for partNumber: String, in data: SKUData) -> String {
+        if let name = data.productName(forSKU: partNumber) { return name }
+        if partNumber == effectiveCustomSku, let nickname = customSkuNickname, nickname.isEmpty == false {
+            return nickname
+        }
+        return partNumber
+    }
+
+    private func filteredSKUs(in data: SKUData) -> [String] {
+        let effectivePreferred = preferredSKUs.intersection(data.orderedSKUs)
+        var skus = data.orderedSKUs
+        if let custom = effectiveCustomSku, skus.contains(custom) == false {
+            skus.append(custom)
+        }
+        return skus.filter { sku in
+            let isAvailable = availableSkus.contains(sku)
+            if sku == effectiveCustomSku { return isAvailable }
+            if effectivePreferred.isEmpty { return isAvailable }
+            return isAvailable && effectivePreferred.contains(sku)
+        }
+    }
 
     var body: some View {
         let productFont = useLargeText ? Font.title.weight(.medium) : Font.body.weight(.medium)
@@ -25,18 +55,13 @@ struct ProductAvailabilityList: View {
             Text(emptyTokenMessage)
                 .foregroundColor(.secondary)
         } else if let data = skuData {
-            let effectivePreferred = preferredSKUs.intersection(data.orderedSKUs)
-            let filtered = data.orderedSKUs.filter { sku in
-                let isAvailable = availableSkus.contains(sku)
-                if effectivePreferred.isEmpty { return isAvailable }
-                return isAvailable && effectivePreferred.contains(sku)
-            }
+            let filtered = filteredSKUs(in: data)
             if filtered.isEmpty {
                 Text("No models available in-store.")
                     .foregroundColor(.secondary)
             } else {
                 ForEach(filtered, id: \.self) { partNumber in
-                    let name = data.productName(forSKU: partNumber) ?? partNumber
+                    let name = displayName(for: partNumber, in: data)
                     VStack(alignment: .leading, spacing: 4) {
                         HStack {
                             Text(name)
