@@ -74,6 +74,7 @@ final class ViewModel: ObservableObject {
         case .homepod: token = defaults.preferredHomePodToken
         case .avp: token = defaults.preferredAVPToken
         case .appletv: token = defaults.preferredAppleTVToken
+        case .homeview: token = defaults.preferredHomeViewToken
         case .other: token = ""
         }
         guard token.isEmpty == false else { return nil }

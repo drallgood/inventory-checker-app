@@ -1,6 +1,6 @@
 # InventoryWatch
 
-macOS app to monitor Apple Store pickup availability for iPhone, Apple Watch, Mac, iPad, AirPods, HomePod, Apple Vision Pro, and Apple TV.
+macOS app to monitor Apple Store pickup availability for iPhone, Apple Watch, Mac, iPad, AirPods, HomePod, Apple Vision Pro, Apple TV, and HomeView.
 
 > **Originally created by [Worth Baker](https://github.com/worthbak) (@worthbak).**
 > The project was handed over to [@drallgood](https://github.com/drallgood) for continued
@@ -13,7 +13,7 @@ macOS app to monitor Apple Store pickup availability for iPhone, Apple Watch, Ma
 - Multiple saved searches, each with its own country and store
 - Master-detail search settings with immediate saving, plus separate inventory results for each search
 - Per-country store selection (35+ countries, including multi-language stores in Belgium and Switzerland)
-- Per-model token selection for all Apple product families (iPhone, iPad, Mac, Apple Watch, AirPods, HomePod, Apple Vision Pro, Apple TV)
+- Per-model token selection for all Apple product families (iPhone, iPad, Mac, Apple Watch, AirPods, HomePod, Apple Vision Pro, Apple TV, HomeView)
 - Configurable update intervals with notifications
 - Automatic app update checks and signed update installation through Sparkle
 - Stable and beta update channels
@@ -87,7 +87,7 @@ InventoryWatch/
 ├── Catalogs/
 │   ├── countries.json               # 35 countries with shortcodes, locales, multi-language variants
 │   ├── Stores_GlobalBootstrap.json   # Store locations (536 stores, 26 countries)
-│   └── *-intl.json                  # Per-model catalog files (35+ files covering all 7 product families)
+│   └── *-intl.json                  # Per-model catalog files (35+ files covering every product family)
 ├── Assets.xcassets/                 # App icon
 └── InventoryWatchTests/             # Unit tests (catalog parsing, country data, SKU resolution)
 ```
@@ -184,7 +184,7 @@ python3 scrape_models.py --family ipad --all-models
 python3 scrape_models.py --family mac --all-models --countries US,UK,DE
 ```
 
-Available families: `iphone`, `watch`, `mac`, `ipad`, `airpods`, `homepod`, `avp`, `appletv`
+Available families: `iphone`, `watch`, `mac`, `ipad`, `airpods`, `homepod`, `avp`, `appletv`, `homeview`
 
 Or use the convenience script to scrape all families at once:
 ```bash

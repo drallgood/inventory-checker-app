@@ -36,6 +36,7 @@
 		4691125A2E7CB945004C26BC /* Mac-MacbookAir-intl.json in Resources */ = {isa = PBXBuildFile; fileRef = 4691124D2E7CB945004C26BC /* Mac-MacbookAir-intl.json */; };
 		46C84B2530C4867B00627FCF /* Mac-MacbookProProledXdr-intl.json in Resources */ = {isa = PBXBuildFile; fileRef = 46C84B2430C4867B00627FCF /* Mac-MacbookProProledXdr-intl.json */; };
 		46C84B2630C4867B00627FCF /* AppleTV-AppleTv4k-intl.json in Resources */ = {isa = PBXBuildFile; fileRef = 46C84B2330C4867B00627FCF /* AppleTV-AppleTv4k-intl.json */; };
+		46C84B2830C4867B00627FCF /* HomeView-HomeView-intl.json in Resources */ = {isa = PBXBuildFile; fileRef = 46C84B2730C4867B00627FCF /* HomeView-HomeView-intl.json */; };
 		46CF223A305203B30017DCE1 /* AirPods-5-intl.json in Resources */ = {isa = PBXBuildFile; fileRef = 46CF2237305203B30017DCE1 /* AirPods-5-intl.json */; };
 		46CF223B305203B30017DCE1 /* iPhone-18Pro-intl.json in Resources */ = {isa = PBXBuildFile; fileRef = 46CF2238305203B30017DCE1 /* iPhone-18Pro-intl.json */; };
 		46CF223C305203B30017DCE1 /* iPhone-Duo-intl.json in Resources */ = {isa = PBXBuildFile; fileRef = 46CF2239305203B30017DCE1 /* iPhone-Duo-intl.json */; };
@@ -76,6 +77,7 @@
 		46F13B152E8000B000CBE7DB /* iPad-Mini-intl.json in Resources */ = {isa = PBXBuildFile; fileRef = 46F13B142E8000B000CBE7DB /* iPad-Mini-intl.json */; };
 		A10000000000000000000001 /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000003 /* Sparkle */; };
 		A1B2C3D4E5F60718293A0012 /* JSONCatalogAppleTV.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A0011 /* JSONCatalogAppleTV.swift */; };
+		A1B2C3D4E5F60718293A0014 /* JSONCatalogHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D4E5F60718293A0013 /* JSONCatalogHomeView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -119,6 +121,7 @@
 		4691124F2E7CB945004C26BC /* Mac-Mini-intl.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Mac-Mini-intl.json"; sourceTree = "<group>"; };
 		469112522E7CB945004C26BC /* Mac-Studio-intl.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Mac-Studio-intl.json"; sourceTree = "<group>"; };
 		46C84B2330C4867B00627FCF /* AppleTV-AppleTv4k-intl.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "AppleTV-AppleTv4k-intl.json"; sourceTree = "<group>"; };
+		46C84B2730C4867B00627FCF /* HomeView-HomeView-intl.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "HomeView-HomeView-intl.json"; sourceTree = "<group>"; };
 		46C84B2430C4867B00627FCF /* Mac-MacbookProProledXdr-intl.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "Mac-MacbookProProledXdr-intl.json"; sourceTree = "<group>"; };
 		46CF2237305203B30017DCE1 /* AirPods-5-intl.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "AirPods-5-intl.json"; sourceTree = "<group>"; };
 		46CF2238305203B30017DCE1 /* iPhone-18Pro-intl.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "iPhone-18Pro-intl.json"; sourceTree = "<group>"; };
@@ -161,6 +164,7 @@
 		46F13B142E8000B000CBE7DB /* iPad-Mini-intl.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "iPad-Mini-intl.json"; sourceTree = "<group>"; };
 		A10000000000000000000004 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		A1B2C3D4E5F60718293A0011 /* JSONCatalogAppleTV.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONCatalogAppleTV.swift; sourceTree = "<group>"; };
+		A1B2C3D4E5F60718293A0013 /* JSONCatalogHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JSONCatalogHomeView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -251,6 +255,7 @@
 				46F11C7A304B9E0B0000EBF2 /* JSONCatalogAVP.swift */,
 				46F11C7B304B9E0B0000EBF2 /* JSONCatalogHomePod.swift */,
 				A1B2C3D4E5F60718293A0011 /* JSONCatalogAppleTV.swift */,
+				A1B2C3D4E5F60718293A0013 /* JSONCatalogHomeView.swift */,
 				385886B429082831003D3C80 /* ViewModel.swift */,
 				386FDC69273A200000C1BAC2 /* NotificationManager.swift */,
 				38D307DA2745E2E700A0686D /* Analytics.swift */,
@@ -273,6 +278,7 @@
 			isa = PBXGroup;
 			children = (
 				46C84B2330C4867B00627FCF /* AppleTV-AppleTv4k-intl.json */,
+				46C84B2730C4867B00627FCF /* HomeView-HomeView-intl.json */,
 				46C84B2430C4867B00627FCF /* Mac-MacbookProProledXdr-intl.json */,
 				46CF2237305203B30017DCE1 /* AirPods-5-intl.json */,
 				46CF2238305203B30017DCE1 /* iPhone-18Pro-intl.json */,
@@ -445,6 +451,7 @@
 				46F11C88304C23760000EBF2 /* AppleVisionPro-AppleVisionPro-intl.json in Resources */,
 				46C84B2530C4867B00627FCF /* Mac-MacbookProProledXdr-intl.json in Resources */,
 				46C84B2630C4867B00627FCF /* AppleTV-AppleTv4k-intl.json in Resources */,
+				46C84B2830C4867B00627FCF /* HomeView-HomeView-intl.json in Resources */,
 				46F11C8B304C23760000EBF2 /* HomePod-Mini-intl.json in Resources */,
 				46F11C8C304C23760000EBF2 /* HomePod-Homepod-intl.json in Resources */,
 				46F11C8D304C23760000EBF2 /* AppleVisionPro-ZeissOpticalInserts-intl.json in Resources */,
@@ -484,6 +491,7 @@
 				46F11C7D304B9E0B0000EBF2 /* JSONCatalogHomePod.swift in Sources */,
 				46F11C7E304B9E0B0000EBF2 /* JSONCatalogAirPods.swift in Sources */,
 				A1B2C3D4E5F60718293A0012 /* JSONCatalogAppleTV.swift in Sources */,
+				A1B2C3D4E5F60718293A0014 /* JSONCatalogHomeView.swift in Sources */,
 				3891902F28E8831B0051FE3A /* StoreBootstrap.swift in Sources */,
 				385886B529082831003D3C80 /* ViewModel.swift in Sources */,
 				386FDC592739DA7300C1BAC2 /* ContentView.swift in Sources */,

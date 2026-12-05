@@ -244,6 +244,11 @@
       "family": "appletv",
       "entrypoints": ["shop/buy-tv/apple-tv-4k"],
       "manual_tokens": ["apple-tv-4k"]
+    },
+    {
+      "family": "homeview",
+      "entrypoints": ["shop/buy-home/apple-homeview"],
+      "manual_tokens": ["apple-homeview"]
     }
   ],
   "model_variants": {
@@ -430,6 +435,18 @@
       "post_filter_keep_minimal": true,
       "bto_extraction": false,
       "handler": "AppleTVHandler"
+    },
+    "homeview": {
+      "display_name": "HomeView",
+      "file_prefix": "HomeView",
+      "part_number_prefix": null,
+      "retry_full_price": false,
+      "skip_screensize_extraction": false,
+      "prune_keep_incomplete": true,
+      "prune_keep_regional_name": true,
+      "post_filter_keep_minimal": true,
+      "bto_extraction": false,
+      "handler": "HomeViewHandler"
     }
   },
   "token_display_overrides": {
@@ -441,6 +458,7 @@
     "macstudio": "MacStudio",
     "homepod": "HomePod",
     "homepodmini": "HomePodmini",
-    "airpods": "AirPods"
+    "airpods": "AirPods",
+    "apple-homeview": "HomeView"
   }
 }

@@ -6,7 +6,7 @@
 # which silently drops whole regions from the generated catalogs.
 set -uo pipefail
 
-FAMILIES=(iphone watch mac ipad airpods homepod avp appletv)
+FAMILIES=(iphone watch mac ipad airpods homepod avp appletv homeview)
 FAILED=0
 
 mkdir -p logs

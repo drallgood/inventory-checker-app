@@ -3043,7 +3043,7 @@ class Scraper:
 def main():
     ap = argparse.ArgumentParser(description="Entry-point driven Apple models scraper (per-model JSON)")
     ap.add_argument('--config', default=DEFAULT_CONFIG_PATH, help='Path to scraper_config.json')
-    ap.add_argument('--family', choices=['iphone', 'watch', 'mac', 'ipad', 'airpods', 'homepod', 'avp', 'appletv', 'accessories'], required=True)
+    ap.add_argument('--family', choices=['iphone', 'watch', 'mac', 'ipad', 'airpods', 'homepod', 'avp', 'appletv', 'homeview', 'accessories'], required=True)
     ap.add_argument('--token', action='append', help='Model token to update (repeatable)')
     ap.add_argument('--all-models', action='store_true', help='Discover and scrape all models for the family')
     ap.add_argument('--countries', help='Comma-separated list of country codes to scrape (e.g., US,AT,UK)')

@@ -57,6 +57,7 @@ struct SettingsView: View {
     @AppStorage("preferredHomePodToken") private var preferredHomePodToken: String = ""
     @AppStorage("preferredAVPToken") private var preferredAVPToken: String = ""
     @AppStorage("preferredAppleTVToken") private var preferredAppleTVToken: String = ""
+    @AppStorage("preferredHomeViewToken") private var preferredHomeViewToken: String = ""
     @AppStorage("useLargeText") private var useLargeText: Bool = false
     
     @State private var selectedCountryIndex = 0
@@ -88,6 +89,8 @@ struct SettingsView: View {
     @State private var avpTokenNames: [String: String] = [:]
     @State private var availableAppleTVTokens: [String] = []
     @State private var appleTVTokenNames: [String: String] = [:]
+    @State private var availableHomeViewTokens: [String] = []
+    @State private var homeViewTokenNames: [String: String] = [:]
     
     var body: some View {
         NavigationSplitView {
@@ -152,6 +155,7 @@ struct SettingsView: View {
         .onChange(of: preferredHomePodToken) { handlePreferredHomePodTokenChange() }
         .onChange(of: preferredAVPToken) { handlePreferredAVPTokenChange() }
         .onChange(of: preferredAppleTVToken) { handlePreferredAppleTVTokenChange() }
+        .onChange(of: preferredHomeViewToken) { handlePreferredHomeViewTokenChange() }
     }
 
     // Break complex views into smaller computed blocks to assist the type-checker
@@ -356,6 +360,10 @@ struct SettingsView: View {
         let isAppleTV: Bool = {
             guard let fam = ProductFamily(rawValue: preferredProductType) else { return false }
             return fam.isAppleTV
+        }()
+        let isHomeView: Bool = {
+            guard let fam = ProductFamily(rawValue: preferredProductType) else { return false }
+            return fam.isHomeView
         }()
         let isOther: Bool = {
             guard let fam = ProductFamily(rawValue: preferredProductType) else { return false }
@@ -606,6 +614,39 @@ struct SettingsView: View {
             .id("appletvpicker-\(preferredCountry)-\(preferredProductType)-\(availableAppleTVTokens.joined(separator: ","))")
             .pickerStyle(.menu)
             .frame(minWidth: 260)
+        } else if isHomeView {
+            let selectedHomeViewDisplayName: String = {
+                if let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()],
+                   preferredHomeViewToken.isEmpty == false,
+                   let name = JSONCatalogHomeView.tokenDisplayName(for: country, sourcePage: preferredHomeViewToken) {
+                    return name
+                }
+                return homeViewTokenNames[preferredHomeViewToken] ?? preferredHomeViewToken
+            }()
+            HStack {
+                Text("HomeView Model")
+                Spacer()
+                Text(selectedHomeViewDisplayName).foregroundColor(.secondary)
+            }
+            if let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()] {
+                let pdpBase = JSONCatalogHomeView.pdpBaseURL(for: country, sourcePage: preferredHomeViewToken)
+                HStack(spacing: 8) {
+                    Text("PDP Base")
+                    Spacer()
+                    Text(pdpBase?.absoluteString ?? "—")
+                        .foregroundColor(.secondary)
+                        .lineLimit(1)
+                        .truncationMode(.middle)
+                }
+            }
+            Picker("", selection: $preferredHomeViewToken) {
+                ForEach(availableHomeViewTokens, id: \.self) { token in
+                    Text(homeViewTokenNames[token] ?? token).tag(token)
+                }
+            }
+            .id("homeviewpicker-\(preferredCountry)-\(preferredProductType)-\(availableHomeViewTokens.joined(separator: ","))")
+            .pickerStyle(.menu)
+            .frame(minWidth: 260)
         } else if isOther {
             Text("Enter a custom SKU below to monitor an unsupported product.")
                 .font(.caption)
@@ -637,6 +678,7 @@ struct SettingsView: View {
         case .homepod: token = preferredHomePodToken
         case .avp: token = preferredAVPToken
         case .appletv: token = preferredAppleTVToken
+        case .homeview: token = preferredHomeViewToken
         case .other: token = ""
         }
         if family.isOther {
@@ -680,6 +722,7 @@ struct SettingsView: View {
         case .homepod: tokenName = homepodTokenNames[search.token] ?? search.token
         case .avp: tokenName = avpTokenNames[search.token] ?? search.token
         case .appletv: tokenName = appleTVTokenNames[search.token] ?? search.token
+        case .homeview: tokenName = homeViewTokenNames[search.token] ?? search.token
         case .other: tokenName = search.customSkuData?.nickname ?? "Custom SKU"
         }
         return "\(search.family.searchDisplayName(modelName: tokenName)) · \(countryName)"
@@ -785,6 +828,18 @@ struct SettingsView: View {
             if let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()],
                preferredAppleTVToken.isEmpty == false,
                let skuData = SKUDataLoader().appleTVSKUData(forToken: preferredAppleTVToken, country: country) {
+                allModels = skuData.orderedSKUs.map { sku in
+                    let name = skuData.productName(forSKU: sku) ?? sku
+                    return ProductModel(sku: sku, name: name, isFavorite: favoriteSkus.contains(sku))
+                }
+                return
+            }
+        }
+        // When HomeView is selected and a token is chosen, use HomeView token path
+        if family?.isHomeView == true {
+            if let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()],
+               preferredHomeViewToken.isEmpty == false,
+               let skuData = SKUDataLoader().homeViewSKUData(forToken: preferredHomeViewToken, country: country) {
                 allModels = skuData.orderedSKUs.map { sku in
                     let name = skuData.productName(forSKU: sku) ?? sku
                     return ProductModel(sku: sku, name: name, isFavorite: favoriteSkus.contains(sku))
@@ -1035,6 +1090,26 @@ struct SettingsView: View {
             preferredAppleTVToken = saved
         } else if preferredAppleTVToken.isEmpty || availableAppleTVTokens.contains(preferredAppleTVToken) == false {
             preferredAppleTVToken = availableAppleTVTokens.first ?? ""
+        }
+    }
+
+    @MainActor func loadHomeViewTokens() async {
+        guard let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()] else { return }
+        availableHomeViewTokens = JSONCatalogHomeView.categoriesSourcePages(for: country)
+        var names: [String: String] = [:]
+        for token in availableHomeViewTokens {
+            if let explicit = JSONCatalogHomeView.tokenDisplayName(for: country, sourcePage: token), explicit.isEmpty == false {
+                names[token] = explicit
+                continue
+            }
+            names[token] = token.replacingOccurrences(of: "-", with: " ").capitalized
+        }
+        homeViewTokenNames = names
+        let perCountryKey = "preferredHomeViewToken.\(preferredCountry.uppercased())"
+        if let saved = UserDefaults.standard.string(forKey: perCountryKey), availableHomeViewTokens.contains(saved) {
+            preferredHomeViewToken = saved
+        } else if preferredHomeViewToken.isEmpty || availableHomeViewTokens.contains(preferredHomeViewToken) == false {
+            preferredHomeViewToken = availableHomeViewTokens.first ?? ""
         }
     }
 
@@ -1305,6 +1380,7 @@ struct SettingsView: View {
         case .homepod: await loadHomePodTokens()
         case .avp: await loadAVPTokens()
         case .appletv: await loadAppleTVTokens()
+        case .homeview: await loadHomeViewTokens()
         case .other: break
         }
     }
@@ -1319,6 +1395,7 @@ struct SettingsView: View {
         case .homepod: preferredHomePodToken
         case .avp: preferredAVPToken
         case .appletv: preferredAppleTVToken
+        case .homeview: preferredHomeViewToken
         case .other: ""
         }
     }
@@ -1333,6 +1410,7 @@ struct SettingsView: View {
         case .homepod: availableHomePodTokens
         case .avp: availableAVPTokens
         case .appletv: availableAppleTVTokens
+        case .homeview: availableHomeViewTokens
         case .other: []
         }
     }
@@ -1349,6 +1427,7 @@ struct SettingsView: View {
         case .homepod: skuData = loader.homepodSKUData(forToken: token, country: country)
         case .avp: skuData = loader.avpSKUData(forToken: token, country: country)
         case .appletv: skuData = loader.appleTVSKUData(forToken: token, country: country)
+        case .homeview: skuData = loader.homeViewSKUData(forToken: token, country: country)
         case .other: skuData = nil
         }
         return skuData?.orderedSKUs.isEmpty == false
@@ -1370,6 +1449,7 @@ struct SettingsView: View {
     private func handlePreferredHomePodTokenChange() { handlePreferredWatchTokenChange() }
     private func handlePreferredAVPTokenChange() { handlePreferredWatchTokenChange() }
     private func handlePreferredAppleTVTokenChange() { handlePreferredWatchTokenChange() }
+    private func handlePreferredHomeViewTokenChange() { handlePreferredWatchTokenChange() }
 
     private func handleSelectedSearchChange(_ id: UUID?) {
         guard let id else { return }
@@ -1450,6 +1530,7 @@ struct SettingsView: View {
         case .homepod: preferredHomePodToken = token
         case .avp: preferredAVPToken = token
         case .appletv: preferredAppleTVToken = token
+        case .homeview: preferredHomeViewToken = token
         case .other: break
         }
     }
@@ -1471,6 +1552,8 @@ struct SettingsView: View {
         await loadAVPTokens()
         guard isCurrentSearchLoad(searchID: searchID, generation: generation) else { return }
         await loadAppleTVTokens()
+        guard isCurrentSearchLoad(searchID: searchID, generation: generation) else { return }
+        await loadHomeViewTokens()
     }
 }
 

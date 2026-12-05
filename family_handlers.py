@@ -926,6 +926,100 @@ class AppleTVHandler(FamilyHandler):
 
 
 # ---------------------------------------------------------------------------
+# HomeView Handler
+# ---------------------------------------------------------------------------
+
+class HomeViewHandler(FamilyHandler):
+    """HomeView: translate colors, name configurations from mount/color, drop cross-regional stray SKUs."""
+
+    def enrich_skus(self, skus: dict, payload: dict, region: dict) -> dict:
+        """Translate colorDisplay using dimensionColor mappings from page HTML."""
+        if not skus or not payload:
+            return skus
+        html = payload.get('html', '')
+        if not html:
+            return skus
+
+        color_map = {}
+        for m in re.finditer(r'"dimensionColor"\s*:\s*\{', html):
+            block = html[m.end(): m.end() + 3000]
+            for kv in re.finditer(r'"([a-z0-9_]+)"\s*:\s*\{[^}]*?\"(?:value|header)\"\s*:\s*\"([^"]+)"', block, re.IGNORECASE):
+                key, val = kv.group(1), kv.group(2)
+                if key not in ('title', 'variantOrder', 'variantSortOrder'):
+                    color_map[key.lower()] = val
+
+        applied = 0
+        for k, v in skus.items():
+            if not isinstance(v, dict):
+                continue
+            cd = (v.get('colorDisplay') or '').strip()
+            ck = (v.get('colorKey') or '').strip() or cd.lower()
+            translated = color_map.get(ck.lower()) or color_map.get(cd.lower())
+            if translated and translated != cd:
+                v['colorDisplay'] = translated
+                v['colorKey'] = ck
+                applied += 1
+
+        if applied:
+            print(f"[debug][homeview] Translated {applied} colorDisplay(s) from page data")
+        return skus
+
+    def post_process_skus(self, skus: dict, payload: dict, token: str,
+                          inferred_display: str | None, family_config: dict) -> dict:
+        if not skus:
+            return skus
+
+        display = inferred_display or family_config.get('display_name', 'HomeView')
+
+        # Mount variant per part number ("homeview_standalone" / "homeview_wallmount").
+        bs = (payload.get('bootstrap') or {}) if isinstance(payload, dict) else {}
+        pn_to_mount: Dict[str, str] = {}
+        bs_products = set()
+        for p in (bs.get('productSelectionData', {}) or {}).get('products', []):
+            if not isinstance(p, dict):
+                continue
+            pn = (p.get('partNumber') or p.get('btrOrFdPartNumber') or '').strip()
+            if not pn:
+                continue
+            bs_products.add(pn)
+            base = p.get('basePartNumber') or pn[:6]
+            bs_products.add(base)
+            mount = (p.get('dimensionMerchModel') or '').strip().lower()
+            for key in (pn, base):
+                pn_to_mount[key] = mount
+
+        # Rebuild a name only when the page left it empty or family-generic.
+        generic = {'homeview', 'apple homeview', display.lower(), token.lower()}
+        for k, v in skus.items():
+            if not isinstance(v, dict):
+                continue
+            name = (v.get('name') or '').strip()
+            if name and name.lower() not in generic:
+                continue
+            mount = pn_to_mount.get(k) or pn_to_mount.get(k[:6]) or ''
+            parts = [display]
+            if 'wallmount' in mount or 'wall_mount' in mount:
+                parts.append('Wall Mounted')
+            color = (v.get('colorDisplay') or '').strip()
+            if color and color.lower() not in display.lower():
+                parts.append(color)
+            v['name'] = ' '.join(parts)
+
+        # Drop stray SKUs from cross-regional ld+json, like the HomePod/AirPods handlers.
+        if bs_products:
+            kept = {}
+            for k in skus:
+                if k in bs_products or any(k.startswith(bp) for bp in bs_products if len(bp) >= 4):
+                    kept[k] = skus[k]
+            dropped = len(skus) - len(kept)
+            if dropped:
+                skus = kept
+                print(f"[debug][homeview] Dropped {dropped} stray SKU(s) — kept {len(skus)} matching bootstrap products")
+
+        return skus
+
+
+# ---------------------------------------------------------------------------
 # AirPods Handler
 # ---------------------------------------------------------------------------
 
@@ -1374,6 +1468,7 @@ _HANDLERS: Dict[str, type] = {
     'MacHandler': MacHandler,
     'AVPHandler': AVPHandler,
     'AppleTVHandler': AppleTVHandler,
+    'HomeViewHandler': HomeViewHandler,
     'AirPodsHandler': AirPodsHandler,
     'HomePodHandler': HomePodHandler,
     'IPadHandler': IPadHandler,

@@ -126,6 +126,12 @@ struct NotificationSender {
             }
             return "Apple TV"
         }
+        if family.isHomeView {
+            if let display = await displayNameForHomeViewToken(token: search.token, country: country) {
+                return display
+            }
+            return "HomeView"
+        }
         // Fallback: infer from SKU names (should not typically be reached)
         for sku in skuData.orderedSKUs {
             if let productName = skuData.productName(forSKU: sku) {
@@ -230,6 +236,19 @@ struct NotificationSender {
             return token.replacingOccurrences(of: "-", with: " ").capitalized
         }
     }
+
+    private func displayNameForHomeViewToken(token: String, country: Country) async -> String? {
+        return await MainActor.run {
+            guard let dict = JSONCatalogHomeView.categoryData(for: country, sourcePage: token), let md = dict.values.first else { return nil }
+            if let famName = md.familyName, famName.isEmpty == false, famName.lowercased() != "unknown" {
+                return famName
+            }
+            if md.family.isEmpty == false {
+                return md.family.replacingOccurrences(of: "_", with: " ").capitalized
+            }
+            return token.replacingOccurrences(of: "-", with: " ").capitalized
+        }
+    }
     
     private func getProductEmoji(for family: ProductFamily) -> String {
         if family.isWatch { return "⌚️" }
@@ -240,6 +259,7 @@ struct NotificationSender {
         if family.isHomePod { return "🔊" }
         if family.isAVP { return "🥽" }
         if family.isAppleTV { return "📺" }
+        if family.isHomeView { return "🏠" }
         return "📱"
     }
     
