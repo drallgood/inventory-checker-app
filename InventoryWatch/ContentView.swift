@@ -292,10 +292,28 @@ struct ContentView: View {
                 categoryURL: { JSONCatalogAppleTV.pdpBaseURL(for: country, sourcePage: search.token) },
                 showPDPPreview: false
             )
+        case .other:
+            ProductAvailabilityList(
+                country: country,
+                token: search.token,
+                emptyTokenMessage: "Enter a custom SKU in Settings.",
+                skuData: nil,
+                availableSkus: availableSkus,
+                pickupInfo: pickupInfo,
+                preferredSKUs: preferredSkus,
+                customSku: search.customSkuData?.sku,
+                customSkuNickname: search.customSkuData?.nickname,
+                productURL: { _ in nil },
+                categoryURL: { nil },
+                showPDPPreview: false
+            )
         }
     }
 
     private func searchTitle(for search: SearchConfiguration, country: Country) -> String {
+        if search.family.isOther {
+            return search.customSkuData?.nickname ?? "Custom SKU"
+        }
         let name: String?
         switch search.family {
         case .watch:
@@ -314,6 +332,8 @@ struct ContentView: View {
             name = displayNameForAVPToken(token: search.token, country: country)
         case .appletv:
             name = displayNameForAppleTVToken(token: search.token, country: country)
+        case .other:
+            name = nil
         }
         return search.family.searchDisplayName(
             modelName: name ?? search.token.replacingOccurrences(of: "-", with: " ").capitalized

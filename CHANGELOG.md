@@ -5,6 +5,7 @@
 ### Added
 
 - Apple TV support. Apple TV is now a product family in the app and the scraper, so Apple TV configurations can be selected and monitored like the other families. Generate the catalog with `python3 scrape_models.py --family appletv --all-models`.
+- An **Other (Custom SKU)** product type for monitoring any Apple part number that doesn't have a bundled catalog, such as newly released products. It queries the part number directly with no catalog or model selection required.
 - MacBook Pro with PROLED XDR Display (M5 Pro and M5 Max, 14- and 16-inch), launched October 28, 2026, in every supported region.
 
 ### Changed

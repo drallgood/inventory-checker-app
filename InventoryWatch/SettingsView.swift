@@ -165,8 +165,10 @@ struct SettingsView: View {
         HStack(alignment: .top, spacing: 24) {
             preferredStoreList
                 .frame(maxWidth: .infinity)
-            preferredModelsList
-                .frame(maxWidth: .infinity)
+            if isOtherSelected == false {
+                preferredModelsList
+                    .frame(maxWidth: .infinity)
+            }
         }
     }
 
@@ -232,8 +234,10 @@ struct SettingsView: View {
             TextField("Custom SKU Nickname", text: $customSkuNicknameDraft, prompt: Text("Nickname for custom SKU"))
                 .focused($customSkuNicknameFieldFocused)
                 .onSubmit { commitCustomSku() }
-            Toggle("Notify only for preferred models", isOn: searchBinding(\.notifyOnlyForPreferredModels, default: false))
-            Toggle("Only show results for preferred models", isOn: searchBinding(\.showOnlyPreferredModels, default: false))
+            if isOtherSelected == false {
+                Toggle("Notify only for preferred models", isOn: searchBinding(\.notifyOnlyForPreferredModels, default: false))
+                Toggle("Only show results for preferred models", isOn: searchBinding(\.showOnlyPreferredModels, default: false))
+            }
             Toggle("Include results from nearby stores", isOn: searchBinding(\.includeNearbyStores, default: true))
         }
     }
@@ -352,6 +356,10 @@ struct SettingsView: View {
         let isAppleTV: Bool = {
             guard let fam = ProductFamily(rawValue: preferredProductType) else { return false }
             return fam.isAppleTV
+        }()
+        let isOther: Bool = {
+            guard let fam = ProductFamily(rawValue: preferredProductType) else { return false }
+            return fam.isOther
         }()
         // Dropdown to switch between product families
         Picker("Product Type", selection: $preferredProductType) {
@@ -598,6 +606,10 @@ struct SettingsView: View {
             .id("appletvpicker-\(preferredCountry)-\(preferredProductType)-\(availableAppleTVTokens.joined(separator: ","))")
             .pickerStyle(.menu)
             .frame(minWidth: 260)
+        } else if isOther {
+            Text("Enter a custom SKU below to monitor an unsupported product.")
+                .font(.caption)
+                .foregroundColor(.secondary)
         }
     }
     
@@ -607,6 +619,10 @@ struct SettingsView: View {
                 selectedCountryIndex = index
             }
         }
+    }
+
+    private var isOtherSelected: Bool {
+        ProductFamily(rawValue: preferredProductType)?.isOther == true
     }
 
     private var currentSearchConfiguration: SearchConfiguration? {
@@ -621,13 +637,20 @@ struct SettingsView: View {
         case .homepod: token = preferredHomePodToken
         case .avp: token = preferredAVPToken
         case .appletv: token = preferredAppleTVToken
+        case .other: token = ""
         }
-        guard token.isEmpty == false else { return nil }
+        if family.isOther {
+            guard customSkuDraft.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty == false else { return nil }
+        } else {
+            guard token.isEmpty == false else { return nil }
+        }
         return SearchConfiguration(
             family: family,
             token: token,
             countryCode: preferredCountry,
-            storeNumber: preferredStoreNumber
+            storeNumber: preferredStoreNumber,
+            customSku: family.isOther ? customSkuDraft : "",
+            customSkuNickname: family.isOther ? customSkuNicknameDraft : ""
         )
     }
 
@@ -642,6 +665,11 @@ struct SettingsView: View {
     }
 
     private func searchDisplayName(_ search: SearchConfiguration) -> String {
+        let countryName = Countries[search.countryCode]?.name ?? search.countryCode
+        if search.family.isOther {
+            let nickname = search.customSkuData?.nickname ?? "Custom SKU"
+            return "\(nickname) · \(countryName)"
+        }
         let tokenName: String
         switch search.family {
         case .watch: tokenName = watchTokenNames[search.token] ?? displayName(forToken: search.token)
@@ -652,8 +680,8 @@ struct SettingsView: View {
         case .homepod: tokenName = homepodTokenNames[search.token] ?? search.token
         case .avp: tokenName = avpTokenNames[search.token] ?? search.token
         case .appletv: tokenName = appleTVTokenNames[search.token] ?? search.token
+        case .other: tokenName = search.customSkuData?.nickname ?? "Custom SKU"
         }
-        let countryName = Countries[search.countryCode]?.name ?? search.countryCode
         return "\(search.family.searchDisplayName(modelName: tokenName)) · \(countryName)"
     }
     
@@ -662,6 +690,11 @@ struct SettingsView: View {
         let favoriteSkus = selectedSearch?.preferredSKUs ?? []
         // Resolve the preferred product type
         let family = ProductFamily(rawValue: preferredProductType)
+        // A custom-SKU-only search has no catalog to list.
+        if family?.isOther == true {
+            allModels = []
+            return
+        }
         // When Apple Watch is selected, use the JSON-driven, cached watch helper (synchronous)
         if family?.isWatch == true {
             if let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()],
@@ -1128,7 +1161,16 @@ struct SettingsView: View {
         guard isLoadingSearchConfiguration == false else { return }
         Task {
             await loadSkus()
-            saveSelectedSearch()
+            if ProductFamily(rawValue: newType)?.isOther == true {
+                // Persist the family switch immediately; the custom SKU is committed separately.
+                if var search = selectedSearch, search.family.isOther == false {
+                    search.family = .other
+                    search.token = ""
+                    model.updateSearchConfiguration(search)
+                }
+            } else {
+                saveSelectedSearch()
+            }
         }
     }
 
@@ -1162,17 +1204,19 @@ struct SettingsView: View {
             guard isCurrentCountryChange(searchID: search.id, countryCode: targetCountry, generation: generation) else { return }
 
             let token = selectedToken(for: search.family)
-            let country = Countries[targetCountry]
-            guard token.isEmpty == false,
-                  availableTokens(for: search.family).contains(token),
-                  let country,
-                  hasCatalogSKUs(for: search.family, token: token, country: country) else {
-                await restoreSearchAfterUnsupportedCountryChange(
-                    search,
-                    expectedCountryCode: targetCountry,
-                    generation: generation
-                )
-                return
+            if search.family.isOther == false {
+                let country = Countries[targetCountry]
+                guard token.isEmpty == false,
+                      availableTokens(for: search.family).contains(token),
+                      let country,
+                      hasCatalogSKUs(for: search.family, token: token, country: country) else {
+                    await restoreSearchAfterUnsupportedCountryChange(
+                        search,
+                        expectedCountryCode: targetCountry,
+                        generation: generation
+                    )
+                    return
+                }
             }
 
             let stores = await model.stores(for: targetCountry)
@@ -1195,15 +1239,11 @@ struct SettingsView: View {
             await loadSkus(searchID: search.id, generation: generation)
             guard isCurrentCountryChange(searchID: search.id, countryCode: targetCountry, generation: generation) else { return }
 
-            model.updateSearchConfiguration(
-                SearchConfiguration(
-                    id: search.id,
-                    family: search.family,
-                    token: token,
-                    countryCode: targetCountry,
-                    storeNumber: storeNumber
-                )
-            )
+            var updated = search
+            updated.token = token
+            updated.countryCode = targetCountry
+            updated.storeNumber = storeNumber
+            model.updateSearchConfiguration(updated)
         }
     }
 
@@ -1265,6 +1305,7 @@ struct SettingsView: View {
         case .homepod: await loadHomePodTokens()
         case .avp: await loadAVPTokens()
         case .appletv: await loadAppleTVTokens()
+        case .other: break
         }
     }
 
@@ -1278,6 +1319,7 @@ struct SettingsView: View {
         case .homepod: preferredHomePodToken
         case .avp: preferredAVPToken
         case .appletv: preferredAppleTVToken
+        case .other: ""
         }
     }
 
@@ -1291,6 +1333,7 @@ struct SettingsView: View {
         case .homepod: availableHomePodTokens
         case .avp: availableAVPTokens
         case .appletv: availableAppleTVTokens
+        case .other: []
         }
     }
 
@@ -1306,6 +1349,7 @@ struct SettingsView: View {
         case .homepod: skuData = loader.homepodSKUData(forToken: token, country: country)
         case .avp: skuData = loader.avpSKUData(forToken: token, country: country)
         case .appletv: skuData = loader.appleTVSKUData(forToken: token, country: country)
+        case .other: skuData = nil
         }
         return skuData?.orderedSKUs.isEmpty == false
     }
@@ -1406,6 +1450,7 @@ struct SettingsView: View {
         case .homepod: preferredHomePodToken = token
         case .avp: preferredAVPToken = token
         case .appletv: preferredAppleTVToken = token
+        case .other: break
         }
     }
 

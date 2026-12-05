@@ -51,10 +51,14 @@ struct ProductAvailabilityList: View {
     var body: some View {
         let productFont = useLargeText ? Font.title.weight(.medium) : Font.body.weight(.medium)
 
-        if token.isEmpty {
+        let data = skuData ?? effectiveCustomSku.map {
+            SKUData(orderedSKUs: [$0], lookup: [customSkuNickname ?? $0: $0])
+        }
+
+        if token.isEmpty && effectiveCustomSku == nil {
             Text(emptyTokenMessage)
                 .foregroundColor(.secondary)
-        } else if let data = skuData {
+        } else if let data {
             let filtered = filteredSKUs(in: data)
             if filtered.isEmpty {
                 Text("No models available in-store.")

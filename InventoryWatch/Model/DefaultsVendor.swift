@@ -53,6 +53,7 @@ enum ProductFamily: String, Codable, CaseIterable, Identifiable {
     case homepod = "homepod"
     case avp = "avp"
     case appletv = "appletv"
+    case other = "other"
     var id: Self { self }
     var isWatch: Bool { self == .watch }
     var isIPhone: Bool { self == .iphone }
@@ -62,6 +63,7 @@ enum ProductFamily: String, Codable, CaseIterable, Identifiable {
     var isHomePod: Bool { self == .homepod }
     var isAVP: Bool { self == .avp }
     var isAppleTV: Bool { self == .appletv }
+    var isOther: Bool { self == .other }
 
     func searchDisplayName(modelName: String) -> String {
         if modelName.lowercased().hasPrefix(displayName.lowercased()) {
@@ -80,6 +82,7 @@ enum ProductFamily: String, Codable, CaseIterable, Identifiable {
         case .homepod: return "HomePod"
         case .avp: return "Apple Vision Pro"
         case .appletv: return "Apple TV"
+        case .other: return "Other (Custom SKU)"
         }
     }
 }

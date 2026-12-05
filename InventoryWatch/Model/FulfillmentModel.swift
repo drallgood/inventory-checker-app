@@ -290,20 +290,29 @@ actor FulfillmentModel {
     ) async throws -> (String, SKUData, [String])? {
         guard searches.isEmpty == false else { throw AppError.productNotAvailableInRegion }
 
-        var searchData: [(SearchConfiguration, SKUData)] = []
+        var searchData: [(SearchConfiguration, SKUData?)] = []
         for search in searches {
-            guard search.token.isEmpty == false,
-                  let data = await skuData(for: search, country: country) else {
+            let data: SKUData?
+            if search.token.isEmpty || search.family.isOther {
+                data = nil
+            } else {
+                guard let resolved = await skuData(for: search, country: country) else {
+                    throw AppError.productNotAvailableInRegion
+                }
+                data = resolved
+            }
+            guard data != nil || search.customSkuData != nil else {
                 throw AppError.productNotAvailableInRegion
             }
             searchData.append((search, data))
         }
 
         let combinedSKUData = SKUData(
-            orderedSKUs: unique(searchData.flatMap { $0.1.orderedSKUs }),
+            orderedSKUs: unique(searchData.flatMap { $0.1?.orderedSKUs ?? [] }),
             lookup: searchData.reduce(into: [String: String]()) { lookup, search in
-                for sku in search.1.orderedSKUs {
-                    if let name = search.1.productName(forSKU: sku) {
+                guard let data = search.1 else { return }
+                for sku in data.orderedSKUs {
+                    if let name = data.productName(forSKU: sku) {
                         lookup[sku] = name
                     }
                 }
@@ -311,19 +320,21 @@ actor FulfillmentModel {
         )
         var allSkus: [String] = []
         for (search, data) in searchData {
-            var searchSKUs = data.orderedSKUs
-            if search.family.isMac {
-                searchSKUs = searchSKUs.filter { $0.contains("/") }
-                guard searchSKUs.isEmpty == false else { throw AppError.invalidCatalogData }
+            if let data {
+                var searchSKUs = data.orderedSKUs
+                if search.family.isMac {
+                    searchSKUs = searchSKUs.filter { $0.contains("/") }
+                    guard searchSKUs.isEmpty == false else { throw AppError.invalidCatalogData }
+                }
+                let preferred = search.effectivePreferredSKUs(in: searchSKUs)
+                if search.showOnlyPreferredModels, preferred.isEmpty == false {
+                    searchSKUs = searchSKUs.filter { preferred.contains($0) }
+                } else if preferred.isEmpty == false {
+                    // Keep selected favorites first.
+                    searchSKUs = searchSKUs.filter { preferred.contains($0) } + searchSKUs.filter { preferred.contains($0) == false }
+                }
+                allSkus.append(contentsOf: searchSKUs)
             }
-            let preferred = search.effectivePreferredSKUs(in: searchSKUs)
-            if search.showOnlyPreferredModels, preferred.isEmpty == false {
-                searchSKUs = searchSKUs.filter { preferred.contains($0) }
-            } else if preferred.isEmpty == false {
-                // Keep selected favorites first.
-                searchSKUs = searchSKUs.filter { preferred.contains($0) } + searchSKUs.filter { preferred.contains($0) == false }
-            }
-            allSkus.append(contentsOf: searchSKUs)
             if let custom = search.customSkuData?.sku { allSkus.append(custom) }
         }
         allSkus = unique(allSkus)
@@ -368,6 +379,7 @@ actor FulfillmentModel {
         case .homepod: return await skuDataLoader.homepodSKUData(forToken: search.token, country: country)
         case .avp: return await skuDataLoader.avpSKUData(forToken: search.token, country: country)
         case .appletv: return await skuDataLoader.appleTVSKUData(forToken: search.token, country: country)
+        case .other: return nil
         }
     }
 
