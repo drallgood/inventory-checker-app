@@ -10,6 +10,14 @@ import Foundation
 struct FulfillmentStore: Equatable {
     let store: RetailStore
     let partsAvailability: [PartAvailability]
+    /// Distance in kilometers from the search's preferred store, when known.
+    let distanceKm: Double?
+
+    init(store: RetailStore, partsAvailability: [PartAvailability], distanceKm: Double? = nil) {
+        self.store = store
+        self.partsAvailability = partsAvailability
+        self.distanceKm = distanceKm
+    }
 
     var storeName: String { store.name }
     var storeNumber: String { store.storeNumber }

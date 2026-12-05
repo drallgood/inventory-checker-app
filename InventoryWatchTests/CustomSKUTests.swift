@@ -76,4 +76,33 @@ struct CustomSKUTests {
         let parts = searchResult.availableParts.flatMap { $0.1 }
         #expect(parts.contains { $0.partNumber == "MQD83LL/A" && $0.partName == "Apple TV 4K" })
     }
+
+    @Test func customSkuAlongsideCatalogFamilyIsQueried() async throws {
+        let configuration = URLSessionConfiguration.ephemeral
+        configuration.protocolClasses = [CustomSKUStubProtocol.self]
+        let session = URLSession(configuration: configuration)
+        defer { session.invalidateAndCancel() }
+        CustomSKUStubProtocol.reset()
+
+        let model = FulfillmentModel(session: session)
+        let search = SearchConfiguration(
+            family: .watch,
+            token: "apple-watch",
+            countryCode: "US",
+            storeNumber: "R001",
+            customSku: "MQD83LL/A",
+            customSkuNickname: "Apple TV 4K"
+        )
+
+        let result = try await model.fetchInventory(searches: [search])
+
+        let url = try #require(CustomSKUStubProtocol.capturedURL)
+        #expect(url.absoluteString.contains("=MQD83LL/A"), "custom part should be queried")
+        let partCount = url.absoluteString.components(separatedBy: "parts.").count - 1
+        #expect(partCount > 1, "catalog SKUs should be queried alongside the custom part")
+
+        let searchResult = try #require(result.searchResults.first)
+        let parts = searchResult.availableParts.flatMap { $0.1 }
+        #expect(parts.contains { $0.partNumber == "MQD83LL/A" && $0.partName == "Apple TV 4K" })
+    }
 }

@@ -243,6 +243,17 @@ struct SettingsView: View {
                 Toggle("Only show results for preferred models", isOn: searchBinding(\.showOnlyPreferredModels, default: false))
             }
             Toggle("Include results from nearby stores", isOn: searchBinding(\.includeNearbyStores, default: true))
+            if selectedSearch?.includeNearbyStores ?? true {
+                Picker("Max nearby distance", selection: searchBinding(\.maxNearbyDistanceKm, default: 0)) {
+                    Text("Any distance").tag(0.0)
+                    Text("25 km").tag(25.0)
+                    Text("50 km").tag(50.0)
+                    Text("100 km").tag(100.0)
+                    Text("250 km").tag(250.0)
+                    Text("500 km").tag(500.0)
+                    Text("1000 km").tag(1000.0)
+                }
+            }
         }
     }
 
@@ -707,8 +718,8 @@ struct SettingsView: View {
             token: token,
             countryCode: preferredCountry,
             storeNumber: preferredStoreNumber,
-            customSku: family.isOther ? customSkuDraft : "",
-            customSkuNickname: family.isOther ? customSkuNicknameDraft : ""
+            customSku: customSkuDraft,
+            customSkuNickname: customSkuNicknameDraft
         )
     }
 
@@ -1487,6 +1498,8 @@ struct SettingsView: View {
         preferredStoreNumber = search.storeNumber
         selectedStore = search.storeNumber
         preferredProductType = search.family.rawValue
+        customSkuDraft = search.customSku
+        customSkuNicknameDraft = search.customSkuNickname
         selectedCountryIndex = OrderedCountries.firstIndex(of: search.countryCode) ?? 0
         await loadAllTokens(searchID: id, generation: generation)
         guard isCurrentSearchLoad(searchID: id, generation: generation) else { return }

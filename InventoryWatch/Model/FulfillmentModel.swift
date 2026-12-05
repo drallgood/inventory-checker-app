@@ -195,6 +195,7 @@ actor FulfillmentModel {
                 preferredStoreNumber: firstSearch.storeNumber
             )
             pickupErrors.append(contentsOf: lastPickupErrorKeys)
+            let groupHasDistances = stores.contains { $0.0.distanceKm != nil }
             for search in group {
                 let catalog = (await skuData(for: search, country: country))?.orderedSKUs ?? []
                 var searchMatchingSKUs = Set(catalog)
@@ -209,6 +210,13 @@ actor FulfillmentModel {
                     let matchingParts = parts.filter { searchMatchingSKUs.contains($0.partNumber) }
                     guard matchingParts.isEmpty == false else { return nil }
                     return (store, matchingParts)
+                }.filter { store, _ in
+                    guard search.maxNearbyDistanceKm > 0 else { return true }
+                    if let distance = store.distanceKm {
+                        return distance <= search.maxNearbyDistanceKm
+                    }
+                    // Fail closed when a limit is set and other stores have known distances.
+                    return groupHasDistances == false
                 }
                 searchResults.append(SearchInventoryResult(search: search, availableParts: filteredStores))
             }
@@ -450,7 +458,7 @@ actor FulfillmentModel {
             throw AppError.unexpectedJSONStructure
         }
         
-        let collectedStores: [FulfillmentStore] = storeList.compactMap { storeJSON -> FulfillmentStore? in
+        let rawStores: [(store: RetailStore, parts: [PartAvailability], latitude: Double?, longitude: Double?, reportedDistanceKm: Double?)] = storeList.compactMap { storeJSON in
             guard let name = storeJSON["storeName"] as? String else { return nil }
             guard let number = storeJSON["storeNumber"] as? String else { return nil }
             guard let city = storeJSON["city"] as? String else { return nil }
@@ -483,11 +491,40 @@ actor FulfillmentModel {
                 return PartAvailability(partNumber: partNumber, partName: productName, availability: availability, availabilityStorePickupQuote: availabilityStorePickupQuote)
             }
             
-            
-            
             let storeAddress = StoreAddress(city: city, address1: nil, address2: nil, stateName: state, stateCode: nil, postalCode: nil)
             let retailStore = RetailStore(id: number, name: name, telephone: "", slug: "", address: storeAddress)
-            return FulfillmentStore(store: retailStore, partsAvailability: parsedParts)
+            let latitude = (storeJSON["storelatitude"] as? NSNumber)?.doubleValue
+            let longitude = (storeJSON["storelongitude"] as? NSNumber)?.doubleValue
+            let reportedDistanceKm = Self.reportedDistanceInKm(
+                value: (storeJSON["storedistance"] as? NSNumber)?.doubleValue,
+                unit: storeJSON["storeDistanceWithUnit"] as? String
+            )
+            return (retailStore, parsedParts, latitude, longitude, reportedDistanceKm)
+        }
+        
+        let referenceCoordinate = rawStores.first { $0.store.storeNumber == preferredStoreNumber }
+            .flatMap { entry -> (latitude: Double, longitude: Double)? in
+                guard let latitude = entry.latitude, let longitude = entry.longitude else { return nil }
+                return (latitude, longitude)
+            }
+        
+        let collectedStores: [FulfillmentStore] = rawStores.map { entry in
+            let distanceKm: Double?
+            if let referenceCoordinate, let latitude = entry.latitude, let longitude = entry.longitude {
+                distanceKm = Self.distanceInKm(
+                    latitude1: referenceCoordinate.latitude,
+                    longitude1: referenceCoordinate.longitude,
+                    latitude2: latitude,
+                    longitude2: longitude
+                )
+            } else if let reportedDistanceKm = entry.reportedDistanceKm {
+                distanceKm = reportedDistanceKm
+            } else if entry.store.storeNumber == preferredStoreNumber {
+                distanceKm = 0
+            } else {
+                distanceKm = nil
+            }
+            return FulfillmentStore(store: entry.store, partsAvailability: entry.parts, distanceKm: distanceKm)
         }
         
         return self.parseAvailableModels(
@@ -554,6 +591,32 @@ actor FulfillmentModel {
         default:
             return nil
         }
+    }
+    
+    /// Great-circle distance between two coordinates, in kilometers.
+    static func distanceInKm(
+        latitude1: Double,
+        longitude1: Double,
+        latitude2: Double,
+        longitude2: Double
+    ) -> Double {
+        let earthRadiusKm = 6371.0
+        let lat1 = latitude1 * .pi / 180
+        let lat2 = latitude2 * .pi / 180
+        let deltaLat = (latitude2 - latitude1) * .pi / 180
+        let deltaLon = (longitude2 - longitude1) * .pi / 180
+        let a = sin(deltaLat / 2) * sin(deltaLat / 2)
+            + cos(lat1) * cos(lat2) * sin(deltaLon / 2) * sin(deltaLon / 2)
+        let c = 2 * atan2(sqrt(a), sqrt(1 - a))
+        return earthRadiusKm * c
+    }
+    
+    /// Converts Apple's per-store reported distance (in the locale's unit, e.g. "0.65 km" or "230.6 mi") to kilometers.
+    static func reportedDistanceInKm(value: Double?, unit: String?) -> Double? {
+        guard let value, let unit = unit?.lowercased() else { return nil }
+        if unit.contains("mi") { return value * 1.609344 }
+        if unit.contains("km") { return value }
+        return nil
     }
     
 }

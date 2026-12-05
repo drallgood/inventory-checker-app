@@ -7,6 +7,7 @@
 - HomeView support. Apple HomeView is now a product family in the app and the scraper, so HomeView configurations can be selected and monitored like the other families. Generate the catalog with `python3 scrape_models.py --family homeview --all-models`.
 - Apple TV support. Apple TV is now a product family in the app and the scraper, so Apple TV configurations can be selected and monitored like the other families. Generate the catalog with `python3 scrape_models.py --family appletv --all-models`.
 - An **Other (Custom SKU)** product type for monitoring any Apple part number that doesn't have a bundled catalog, such as newly released products. It queries the part number directly with no catalog or model selection required.
+- A per-search **Max nearby distance** option. When "Include results from nearby stores" is on, you can limit results to stores within a chosen distance (25–1000 km, or any distance) of your selected store. Distances come from the store coordinates Apple returns, falling back to Apple's own reported store distance when coordinates are unavailable.
 - MacBook Pro with PROLED XDR Display (M5 Pro and M5 Max, 14- and 16-inch), launched October 28, 2026, in every supported region.
 
 ### Changed
@@ -17,6 +18,7 @@
 ### Fixed
 
 - Custom SKUs now appear in inventory results. Previously a custom SKU was fetched but never rendered because the results list only displayed SKUs from the product catalog.
+- Custom SKU edits persist again. Selecting a saved custom-SKU search now repopulates the Custom SKU fields instead of showing them empty and overwriting the stored part number, and a custom SKU can be set on any product family, not only **Other (Custom SKU)**.
 - Catalog scraper accuracy (Oct 2026 catalog refresh; contributed by @raysma):
   - Preconfigured Macs take their screen size and display finish from their own product entry where the page provides one, and the fallback search around the part number no longer reads the previous product. It had labelled 16-inch MacBook Pros as 14-inch and added nano-texture to configurations without it. Where a page gives only core counts, names include the plain chip from the container code ("M6" on iMac, "M5" on MacBook Air).
   - Capacities and names no longer keep cut-off page markup such as `128GBn<div class=` or `128 GBn` (iPad pages).

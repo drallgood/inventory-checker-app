@@ -102,6 +102,8 @@ struct SearchConfiguration: Codable, Hashable, Identifiable {
     var showOnlyPreferredModels: Bool
     var notifyOnlyForPreferredModels: Bool
     var includeNearbyStores: Bool
+    /// Maximum distance in kilometers for a nearby store to be included; 0 means no limit.
+    var maxNearbyDistanceKm: Double
 
     /// Preferred SKUs that belong to this search's catalog; empty means no preference applies.
     func effectivePreferredSKUs(in catalog: some Collection<String>) -> Set<String> {
@@ -125,7 +127,8 @@ struct SearchConfiguration: Codable, Hashable, Identifiable {
         preferredSKUs: Set<String> = [],
         showOnlyPreferredModels: Bool = false,
         notifyOnlyForPreferredModels: Bool = false,
-        includeNearbyStores: Bool = true
+        includeNearbyStores: Bool = true,
+        maxNearbyDistanceKm: Double = 0
     ) {
         self.id = id
         self.family = family
@@ -138,6 +141,7 @@ struct SearchConfiguration: Codable, Hashable, Identifiable {
         self.showOnlyPreferredModels = showOnlyPreferredModels
         self.notifyOnlyForPreferredModels = notifyOnlyForPreferredModels
         self.includeNearbyStores = includeNearbyStores
+        self.maxNearbyDistanceKm = maxNearbyDistanceKm
     }
 
     init(from decoder: Decoder) throws {
@@ -163,6 +167,7 @@ struct SearchConfiguration: Codable, Hashable, Identifiable {
             ?? defaults.bool(forKey: "notifyOnlyForPreferredModels")
         includeNearbyStores = try container.decodeIfPresent(Bool.self, forKey: .includeNearbyStores)
             ?? (defaults.object(forKey: "shouldIncludeNearbyStores") as? Bool ?? true)
+        maxNearbyDistanceKm = try container.decodeIfPresent(Double.self, forKey: .maxNearbyDistanceKm) ?? 0
     }
 }
 
