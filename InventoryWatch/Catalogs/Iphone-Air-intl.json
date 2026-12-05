@@ -1,7 +1,7 @@
 {
   "_meta": {
     "family": "iphone",
-    "generated_at": "2026-11-15T13:02:29.959006+00:00",
+    "generated_at": "2026-12-05T18:09:40.242851+00:00",
     "regions_carried_forward": 1,
     "regions_failed": [
       "za"
@@ -974,7 +974,7 @@
             "partNumber": "MG2V4ZD/A"
           },
           "MG2W4ZD/A": {
-            "capacity": "1To",
+            "capacity": "1 To",
             "colorDisplay": "Noir sidéral",
             "colorKey": "spaceblack",
             "dimensionScreensize": "",
@@ -988,7 +988,7 @@
             "partNumber": "MG2W4ZD/A"
           },
           "MG2X4ZD/A": {
-            "capacity": "1To",
+            "capacity": "1 To",
             "colorDisplay": "Blanc nuage",
             "colorKey": "cloudwhite",
             "dimensionScreensize": "",
@@ -1002,7 +1002,7 @@
             "partNumber": "MG2X4ZD/A"
           },
           "MG2Y4ZD/A": {
-            "capacity": "1To",
+            "capacity": "1 To",
             "colorDisplay": "Or clair",
             "colorKey": "lightgold",
             "dimensionScreensize": "",
@@ -1016,7 +1016,7 @@
             "partNumber": "MG2Y4ZD/A"
           },
           "MG304ZD/A": {
-            "capacity": "1To",
+            "capacity": "1 To",
             "colorDisplay": "Bleu ciel",
             "colorKey": "skyblue",
             "dimensionScreensize": "",
@@ -2627,7 +2627,7 @@
           },
           "MG2M4QN/A": {
             "capacity": "256 Gt",
-            "colorDisplay": "Poudan­valkea",
+            "colorDisplay": "Poudanvalkea",
             "colorKey": "cloudwhite",
             "dimensionScreensize": "",
             "family": "iphoneair",
@@ -2655,7 +2655,7 @@
           },
           "MG2P4QN/A": {
             "capacity": "256 Gt",
-            "colorDisplay": "Taivaan­sininen",
+            "colorDisplay": "Taivaansininen",
             "colorKey": "skyblue",
             "dimensionScreensize": "",
             "family": "iphoneair",
@@ -2683,7 +2683,7 @@
           },
           "MG2T4QN/A": {
             "capacity": "512 Gt",
-            "colorDisplay": "Poudan­valkea",
+            "colorDisplay": "Poudanvalkea",
             "colorKey": "cloudwhite",
             "dimensionScreensize": "",
             "family": "iphoneair",
@@ -2711,7 +2711,7 @@
           },
           "MG2V4QN/A": {
             "capacity": "512 Gt",
-            "colorDisplay": "Taivaan­sininen",
+            "colorDisplay": "Taivaansininen",
             "colorKey": "skyblue",
             "dimensionScreensize": "",
             "family": "iphoneair",
@@ -2739,7 +2739,7 @@
           },
           "MG2X4QN/A": {
             "capacity": "1 Tt",
-            "colorDisplay": "Poudan­valkea",
+            "colorDisplay": "Poudanvalkea",
             "colorKey": "cloudwhite",
             "dimensionScreensize": "",
             "family": "iphoneair",
@@ -2767,7 +2767,7 @@
           },
           "MG304QN/A": {
             "capacity": "1 Tt",
-            "colorDisplay": "Taivaan­sininen",
+            "colorDisplay": "Taivaansininen",
             "colorKey": "skyblue",
             "dimensionScreensize": "",
             "family": "iphoneair",

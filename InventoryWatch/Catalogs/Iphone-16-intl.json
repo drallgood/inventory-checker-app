@@ -1,10 +1,9 @@
 {
   "_meta": {
     "family": "iphone",
-    "generated_at": "2026-11-15T13:04:34.404476+00:00",
-    "regions_carried_forward": 2,
+    "generated_at": "2026-12-05T18:11:34.573964+00:00",
+    "regions_carried_forward": 1,
     "regions_failed": [
-      "es",
       "za"
     ],
     "regions_scraped": 33,
@@ -1382,7 +1381,7 @@
           },
           "MYEC3QN/A": {
             "capacity": "128GB",
-            "colorDisplay": "Ultra­mariini",
+            "colorDisplay": "Ultramariini",
             "colorKey": "ultramarine",
             "dimensionScreensize": "6_1inch",
             "family": "iphone16",
@@ -1396,7 +1395,7 @@
           },
           "MYED3QN/A": {
             "capacity": "128GB",
-            "colorDisplay": "Sini­­vihreä",
+            "colorDisplay": "Sinivihreä",
             "colorKey": "teal",
             "dimensionScreensize": "6_1inch",
             "family": "iphone16",

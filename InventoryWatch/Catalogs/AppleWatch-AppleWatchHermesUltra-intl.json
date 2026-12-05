@@ -1,7 +1,7 @@
 {
   "_meta": {
     "family": "watch",
-    "generated_at": "2026-11-15T13:11:36.994619+00:00",
+    "generated_at": "2026-12-05T18:17:12.697218+00:00",
     "regions_scraped": 33,
     "scraper_version": "1.0",
     "token": "apple-watch-hermes-ultra"
@@ -477,14 +477,14 @@
             "colorKey": "natural",
             "dimensionScreensize": "",
             "family": "watch",
-            "familyName": "AppleCare+ 服务计划如何保障你的 Watch",
+            "familyName": "Apple Watch Ultra 4",
             "metadata": {
               "caseSize": "49mm",
               "color": "原色",
               "isRealPartNumber": true,
               "sourcePage": "watch"
             },
-            "name": "AppleCare+ 服务计划如何保障你的 Watch 49mm 原色",
+            "name": "Apple Watch Ultra 4 49mm 原色",
             "partNumber": "MJE04CH/B"
           }
         },

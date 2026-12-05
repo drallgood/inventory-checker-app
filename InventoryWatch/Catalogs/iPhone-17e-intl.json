@@ -1,7 +1,7 @@
 {
   "_meta": {
     "family": "iphone",
-    "generated_at": "2026-11-15T13:03:41.939203+00:00",
+    "generated_at": "2026-12-05T18:10:56.025283+00:00",
     "regions_carried_forward": 1,
     "regions_failed": [
       "za"
@@ -1549,7 +1549,7 @@
           },
           "MHRX4QN/A": {
             "capacity": "256 Gt",
-            "colorDisplay": "Pehmeän­pinkki",
+            "colorDisplay": "Pehmeänpinkki",
             "colorKey": "soft_pink",
             "dimensionScreensize": "",
             "family": "iphone17e",
@@ -1591,7 +1591,7 @@
           },
           "MHU34QN/A": {
             "capacity": "512 Gt",
-            "colorDisplay": "Pehmeän­pinkki",
+            "colorDisplay": "Pehmeänpinkki",
             "colorKey": "soft_pink",
             "dimensionScreensize": "",
             "family": "iphone17e",

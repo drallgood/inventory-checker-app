@@ -1,0 +1,990 @@
+{
+  "_meta": {
+    "family": "appletv",
+    "generated_at": "2026-12-05T18:33:12.800538+00:00",
+    "regions_scraped": 33,
+    "scraper_version": "1.0",
+    "token": "apple-tv-4k"
+  },
+  "country_mappings": {
+    "ae": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "at": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "au": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "be-fr": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "be-nl": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "br": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "ca": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "ch-de": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "ch-fr": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "cn": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "de": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "dk": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "es": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "fi": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "fr": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "hk": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "in": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "it": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "jp": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "kr": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "mx": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "my": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "nl": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "no": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "sa": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "se": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "sg": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "th": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "tr": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "tw": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "uk": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "us": {
+      "localization": {
+        "token_display": {
+          "apple-tv-4k": "Apple TV 4k"
+        }
+      },
+      "shop_paths": {
+        "apple-tv-4k": "shop/buy-tv/apple-tv-4k"
+      }
+    }
+  },
+  "discovered_models": {
+    "ae": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4B/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4B/A"
+          }
+        },
+        "url": "https://www.apple.com/ae/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "at": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4FD/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4FD/A"
+          }
+        },
+        "url": "https://www.apple.com/at/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "au": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4X/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4X/A"
+          }
+        },
+        "url": "https://www.apple.com/au/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "be-fr": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4FD/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4FD/A"
+          }
+        },
+        "url": "https://www.apple.com/be-fr/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "be-nl": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4FD/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4FD/A"
+          }
+        },
+        "url": "https://www.apple.com/be-nl/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "br": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4BZ/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4BZ/A"
+          }
+        },
+        "url": "https://www.apple.com/br/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "ca": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4VC/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4VC/A"
+          }
+        },
+        "url": "https://www.apple.com/ca/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "ch-de": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4FD/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4FD/A"
+          }
+        },
+        "url": "https://www.apple.com/ch-de/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "ch-fr": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4FD/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4FD/A"
+          }
+        },
+        "url": "https://www.apple.com/ch-fr/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "cn": {
+      "apple-tv-4k": {
+        "skus": {},
+        "url": "https://www.apple.com/cn/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "de": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4FD/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4FD/A"
+          }
+        },
+        "url": "https://www.apple.com/de/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "dk": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4KK/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4KK/A"
+          }
+        },
+        "url": "https://www.apple.com/dk/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "es": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4HY/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4HY/A"
+          }
+        },
+        "url": "https://www.apple.com/es/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "fi": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4KK/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4KK/A"
+          }
+        },
+        "url": "https://www.apple.com/fi/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "fr": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4FD/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4FD/A"
+          }
+        },
+        "url": "https://www.apple.com/fr/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "hk": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4ZP/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4ZP/A"
+          }
+        },
+        "url": "https://www.apple.com/hk/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "in": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4HN/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4HN/A"
+          }
+        },
+        "url": "https://www.apple.com/in/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "it": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4T/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4T/A"
+          }
+        },
+        "url": "https://www.apple.com/it/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "jp": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4J/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4J/A"
+          }
+        },
+        "url": "https://www.apple.com/jp/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "kr": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4KH/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4KH/A"
+          }
+        },
+        "url": "https://www.apple.com/kr/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "mx": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4E/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4E/A"
+          }
+        },
+        "url": "https://www.apple.com/mx/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "my": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4ZP/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4ZP/A"
+          }
+        },
+        "url": "https://www.apple.com/my/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "nl": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4FD/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4FD/A"
+          }
+        },
+        "url": "https://www.apple.com/nl/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "no": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4HY/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4HY/A"
+          }
+        },
+        "url": "https://www.apple.com/no/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "sa": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4B/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4B/A"
+          }
+        },
+        "url": "https://www.apple.com/sa/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "se": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4HY/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4HY/A"
+          }
+        },
+        "url": "https://www.apple.com/se/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "sg": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4ZP/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4ZP/A"
+          }
+        },
+        "url": "https://www.apple.com/sg/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "th": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4TH/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4TH/A"
+          }
+        },
+        "url": "https://www.apple.com/th/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "tr": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4TZ/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4TZ/A"
+          }
+        },
+        "url": "https://www.apple.com/tr/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "tw": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4TA/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4TA/A"
+          }
+        },
+        "url": "https://www.apple.com/tw/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "uk": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4B/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4B/A"
+          }
+        },
+        "url": "https://www.apple.com/uk/shop/buy-tv/apple-tv-4k"
+      }
+    },
+    "us": {
+      "apple-tv-4k": {
+        "skus": {
+          "MLFF4LL/A": {
+            "capacity": "",
+            "colorDisplay": "",
+            "colorKey": "",
+            "dimensionScreensize": "",
+            "family": "appletv",
+            "familyName": "Apple TV 4K",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "appletv"
+            },
+            "name": "Apple TV 4K",
+            "partNumber": "MLFF4LL/A"
+          }
+        },
+        "url": "https://www.apple.com/us/shop/buy-tv/apple-tv-4k"
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "_meta": {
     "family": "mac",
-    "generated_at": "2026-11-15T13:15:17.193964+00:00",
+    "generated_at": "2026-12-05T18:20:44.482125+00:00",
     "regions_scraped": 33,
     "scraper_version": "1.0",
     "token": "imac"
@@ -339,11 +339,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Silver 10-Core CPU / 10-Core GPU"
+            "name": "iMac Silver M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084AB/A": {
             "capacity": "",
@@ -352,11 +352,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Green 10-Core CPU / 10-Core GPU"
+            "name": "iMac Green M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094AB/A": {
             "capacity": "",
@@ -365,11 +365,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blue 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blue M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4AB/A": {
             "capacity": "",
@@ -378,11 +378,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pink 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pink M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114AB/A": {
             "capacity": "",
@@ -391,11 +391,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Silver 12-Core CPU / 12-Core GPU"
+            "name": "iMac Silver M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4AB/A": {
             "capacity": "",
@@ -404,11 +404,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Green 12-Core CPU / 12-Core GPU"
+            "name": "iMac Green M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4AB/A": {
             "capacity": "",
@@ -417,11 +417,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blue 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blue M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4AB/A": {
             "capacity": "",
@@ -432,9 +432,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pink 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pink M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/ae/shop/buy-mac/imac"
@@ -450,11 +450,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Silber 10-Core CPU / 10-Core GPU"
+            "name": "iMac Silber M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084D/A": {
             "capacity": "",
@@ -463,11 +463,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Grün 10-Core CPU / 10-Core GPU"
+            "name": "iMac Grün M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094D/A": {
             "capacity": "",
@@ -476,11 +476,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blau 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blau M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4D/A": {
             "capacity": "",
@@ -489,11 +489,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pink 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pink M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114D/A": {
             "capacity": "",
@@ -502,11 +502,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Silber 12-Core CPU / 12-Core GPU"
+            "name": "iMac Silber M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4D/A": {
             "capacity": "",
@@ -515,11 +515,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Grün 12-Core CPU / 12-Core GPU"
+            "name": "iMac Grün M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4D/A": {
             "capacity": "",
@@ -528,11 +528,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blau 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blau M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4D/A": {
             "capacity": "",
@@ -541,11 +541,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pink 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pink M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/at/shop/buy-mac/imac"
@@ -561,11 +561,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Silver 10-Core CPU / 10-Core GPU"
+            "name": "iMac Silver M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084X/A": {
             "capacity": "",
@@ -574,11 +574,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Green 10-Core CPU / 10-Core GPU"
+            "name": "iMac Green M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094X/A": {
             "capacity": "",
@@ -587,11 +587,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blue 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blue M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4X/A": {
             "capacity": "",
@@ -600,11 +600,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pink 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pink M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114X/A": {
             "capacity": "",
@@ -613,11 +613,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Silver 12-Core CPU / 12-Core GPU"
+            "name": "iMac Silver M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4X/A": {
             "capacity": "",
@@ -626,11 +626,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Green 12-Core CPU / 12-Core GPU"
+            "name": "iMac Green M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4X/A": {
             "capacity": "",
@@ -639,11 +639,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blue 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blue M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4X/A": {
             "capacity": "",
@@ -652,11 +652,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pink 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pink M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/au/shop/buy-mac/imac"
@@ -672,11 +672,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Argent 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Argent M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084FN/A": {
             "capacity": "",
@@ -685,11 +685,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Vert 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Vert M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094FN/A": {
             "capacity": "",
@@ -698,11 +698,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Bleu 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Bleu M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4FN/A": {
             "capacity": "",
@@ -711,11 +711,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Rose 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Rose M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114FN/A": {
             "capacity": "",
@@ -724,11 +724,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Argent 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Argent M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4FN/A": {
             "capacity": "",
@@ -737,11 +737,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Vert 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Vert M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4FN/A": {
             "capacity": "",
@@ -750,11 +750,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Bleu 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Bleu M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4FN/A": {
             "capacity": "",
@@ -765,9 +765,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Rose 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Rose M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/be-fr/shop/buy-mac/imac"
@@ -783,11 +783,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Koop iMac Zilver 10-Core CPU / 10-Core GPU"
+            "name": "Koop iMac Zilver M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084FN/A": {
             "capacity": "",
@@ -796,11 +796,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Koop iMac Groen 10-Core CPU / 10-Core GPU"
+            "name": "Koop iMac Groen M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094FN/A": {
             "capacity": "",
@@ -809,11 +809,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Koop iMac Blauw 10-Core CPU / 10-Core GPU"
+            "name": "Koop iMac Blauw M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4FN/A": {
             "capacity": "",
@@ -824,9 +824,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Koop iMac Roze 10-Core CPU / 10-Core GPU"
+            "name": "Koop iMac Roze M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114FN/A": {
             "capacity": "",
@@ -835,11 +835,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Koop iMac Zilver 12-Core CPU / 12-Core GPU"
+            "name": "Koop iMac Zilver M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4FN/A": {
             "capacity": "",
@@ -848,11 +848,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Koop iMac Groen 12-Core CPU / 12-Core GPU"
+            "name": "Koop iMac Groen M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4FN/A": {
             "capacity": "",
@@ -861,11 +861,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Koop iMac Blauw 12-Core CPU / 12-Core GPU"
+            "name": "Koop iMac Blauw M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4FN/A": {
             "capacity": "",
@@ -874,11 +874,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Koop iMac Roze 12-Core CPU / 12-Core GPU"
+            "name": "Koop iMac Roze M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/be-nl/shop/buy-mac/imac"
@@ -887,17 +887,6 @@
     "br": {
       "imac": {
         "skus": {
-          "MD007BR/A": {
-            "capacity": "",
-            "colorDisplay": "",
-            "colorKey": "",
-            "family": "mac",
-            "familyName": "iMac",
-            "metadata": {
-              "isRealPartNumber": true
-            },
-            "name": "iMac"
-          },
           "MH064BZ/A": {
             "capacity": "",
             "colorDisplay": "Prateado",
@@ -905,11 +894,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Prateado 10-Core CPU / 10-Core GPU"
+            "name": "iMac Prateado M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084BZ/A": {
             "capacity": "",
@@ -918,11 +907,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Verde 10-Core CPU / 10-Core GPU"
+            "name": "iMac Verde M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094BZ/A": {
             "capacity": "",
@@ -931,11 +920,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Azul 10-Core CPU / 10-Core GPU"
+            "name": "iMac Azul M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4BZ/A": {
             "capacity": "",
@@ -944,11 +933,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Rosa 10-Core CPU / 10-Core GPU"
+            "name": "iMac Rosa M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114BZ/A": {
             "capacity": "",
@@ -957,11 +946,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Prateado 12-Core CPU / 12-Core GPU"
+            "name": "iMac Prateado M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4BZ/A": {
             "capacity": "",
@@ -970,11 +959,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Verde 12-Core CPU / 12-Core GPU"
+            "name": "iMac Verde M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4BZ/A": {
             "capacity": "",
@@ -985,9 +974,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Azul 12-Core CPU / 12-Core GPU"
+            "name": "iMac Azul M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4BZ/A": {
             "capacity": "",
@@ -996,11 +985,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Rosa 12-Core CPU / 12-Core GPU"
+            "name": "iMac Rosa M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/br/shop/buy-mac/imac"
@@ -1016,11 +1005,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Silver 10-Core CPU / 10-Core GPU"
+            "name": "iMac Silver M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084LL/A": {
             "capacity": "",
@@ -1029,11 +1018,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Green 10-Core CPU / 10-Core GPU"
+            "name": "iMac Green M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094LL/A": {
             "capacity": "",
@@ -1042,11 +1031,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blue 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blue M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4LL/A": {
             "capacity": "",
@@ -1055,11 +1044,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pink 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pink M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114LL/A": {
             "capacity": "",
@@ -1068,11 +1057,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Silver 12-Core CPU / 12-Core GPU"
+            "name": "iMac Silver M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4LL/A": {
             "capacity": "",
@@ -1083,9 +1072,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Green 12-Core CPU / 12-Core GPU"
+            "name": "iMac Green M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4LL/A": {
             "capacity": "",
@@ -1094,11 +1083,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blue 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blue M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4LL/A": {
             "capacity": "",
@@ -1107,11 +1096,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pink 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pink M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/ca/shop/buy-mac/imac"
@@ -1127,11 +1116,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Silber 10-Core CPU / 10-Core GPU"
+            "name": "iMac Silber M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084SM/A": {
             "capacity": "",
@@ -1140,11 +1129,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Grün 10-Core CPU / 10-Core GPU"
+            "name": "iMac Grün M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094SM/A": {
             "capacity": "",
@@ -1155,9 +1144,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blau 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blau M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4SM/A": {
             "capacity": "",
@@ -1166,11 +1155,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pink 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pink M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114SM/A": {
             "capacity": "",
@@ -1179,11 +1168,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Silber 12-Core CPU / 12-Core GPU"
+            "name": "iMac Silber M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4SM/A": {
             "capacity": "",
@@ -1192,11 +1181,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Grün 12-Core CPU / 12-Core GPU"
+            "name": "iMac Grün M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4SM/A": {
             "capacity": "",
@@ -1205,11 +1194,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blau 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blau M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4SM/A": {
             "capacity": "",
@@ -1218,11 +1207,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pink 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pink M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/ch-de/shop/buy-mac/imac"
@@ -1238,11 +1227,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Argent 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Argent M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084SM/A": {
             "capacity": "",
@@ -1251,11 +1240,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Vert 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Vert M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094SM/A": {
             "capacity": "",
@@ -1266,9 +1255,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Bleu 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Bleu M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4SM/A": {
             "capacity": "",
@@ -1277,11 +1266,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Rose 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Rose M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114SM/A": {
             "capacity": "",
@@ -1290,11 +1279,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Argent 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Argent M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4SM/A": {
             "capacity": "",
@@ -1303,11 +1292,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Vert 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Vert M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4SM/A": {
             "capacity": "",
@@ -1316,11 +1305,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Bleu 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Bleu M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4SM/A": {
             "capacity": "",
@@ -1329,11 +1318,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Rose 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Rose M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/ch-fr/shop/buy-mac/imac"
@@ -1349,11 +1338,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac 银色 10-Core CPU / 10-Core GPU"
+            "name": "iMac 银色 M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084CH/A": {
             "capacity": "",
@@ -1362,11 +1351,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac 绿色 10-Core CPU / 10-Core GPU"
+            "name": "iMac 绿色 M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094CH/A": {
             "capacity": "",
@@ -1375,11 +1364,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac 蓝色 10-Core CPU / 10-Core GPU"
+            "name": "iMac 蓝色 M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4CH/A": {
             "capacity": "",
@@ -1388,11 +1377,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac 粉色 10-Core CPU / 10-Core GPU"
+            "name": "iMac 粉色 M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114CH/A": {
             "capacity": "",
@@ -1401,11 +1390,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac 银色 12-Core CPU / 12-Core GPU"
+            "name": "iMac 银色 M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4CH/A": {
             "capacity": "",
@@ -1414,11 +1403,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac 绿色 12-Core CPU / 12-Core GPU"
+            "name": "iMac 绿色 M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4CH/A": {
             "capacity": "",
@@ -1427,11 +1416,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac 蓝色 12-Core CPU / 12-Core GPU"
+            "name": "iMac 蓝色 M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4CH/A": {
             "capacity": "",
@@ -1442,9 +1431,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac 粉色 12-Core CPU / 12-Core GPU"
+            "name": "iMac 粉色 M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/cn/shop/buy-mac/imac"
@@ -1460,11 +1449,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Silber 10-Core CPU / 10-Core GPU"
+            "name": "iMac Silber M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084D/A": {
             "capacity": "",
@@ -1473,11 +1462,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Grün 10-Core CPU / 10-Core GPU"
+            "name": "iMac Grün M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094D/A": {
             "capacity": "",
@@ -1486,11 +1475,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blau 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blau M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4D/A": {
             "capacity": "",
@@ -1499,11 +1488,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pink 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pink M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114D/A": {
             "capacity": "",
@@ -1512,11 +1501,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Silber 12-Core CPU / 12-Core GPU"
+            "name": "iMac Silber M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4D/A": {
             "capacity": "",
@@ -1525,11 +1514,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Grün 12-Core CPU / 12-Core GPU"
+            "name": "iMac Grün M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4D/A": {
             "capacity": "",
@@ -1538,11 +1527,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blau 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blau M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4D/A": {
             "capacity": "",
@@ -1551,11 +1540,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pink 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pink M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/de/shop/buy-mac/imac"
@@ -1573,9 +1562,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Køb iMac sølv 10-Core CPU / 10-Core GPU"
+            "name": "Køb iMac sølv M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084DK/A": {
             "capacity": "",
@@ -1584,11 +1573,11 @@
             "family": "mac",
             "familyName": "Køb iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Køb iMac grøn 10-Core CPU / 10-Core GPU"
+            "name": "Køb iMac grøn M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094DK/A": {
             "capacity": "",
@@ -1597,11 +1586,11 @@
             "family": "mac",
             "familyName": "Køb iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Køb iMac blå 10-Core CPU / 10-Core GPU"
+            "name": "Køb iMac blå M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4DK/A": {
             "capacity": "",
@@ -1610,11 +1599,11 @@
             "family": "mac",
             "familyName": "Køb iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Køb iMac lyserød 10-Core CPU / 10-Core GPU"
+            "name": "Køb iMac lyserød M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114DK/A": {
             "capacity": "",
@@ -1623,11 +1612,11 @@
             "family": "mac",
             "familyName": "Køb iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Køb iMac sølv 12-Core CPU / 12-Core GPU"
+            "name": "Køb iMac sølv M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4DK/A": {
             "capacity": "",
@@ -1636,11 +1625,11 @@
             "family": "mac",
             "familyName": "Køb iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Køb iMac grøn 12-Core CPU / 12-Core GPU"
+            "name": "Køb iMac grøn M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4DK/A": {
             "capacity": "",
@@ -1649,11 +1638,11 @@
             "family": "mac",
             "familyName": "Køb iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Køb iMac blå 12-Core CPU / 12-Core GPU"
+            "name": "Køb iMac blå M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4DK/A": {
             "capacity": "",
@@ -1662,11 +1651,11 @@
             "family": "mac",
             "familyName": "Køb iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Køb iMac lyserød 12-Core CPU / 12-Core GPU"
+            "name": "Køb iMac lyserød M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/dk/shop/buy-mac/imac"
@@ -1682,11 +1671,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Plata 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Plata M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084Y/A": {
             "capacity": "",
@@ -1695,11 +1684,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Verde 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Verde M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094Y/A": {
             "capacity": "",
@@ -1708,11 +1697,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Azul 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Azul M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4Y/A": {
             "capacity": "",
@@ -1721,11 +1710,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Rosa 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Rosa M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114Y/A": {
             "capacity": "",
@@ -1734,11 +1723,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Plata 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Plata M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4Y/A": {
             "capacity": "",
@@ -1747,11 +1736,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Verde 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Verde M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4Y/A": {
             "capacity": "",
@@ -1760,11 +1749,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Azul 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Azul M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4Y/A": {
             "capacity": "",
@@ -1773,11 +1762,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Rosa 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Rosa M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/es/shop/buy-mac/imac"
@@ -1795,9 +1784,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Hopea 10-Core CPU / 10-Core GPU"
+            "name": "iMac Hopea M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084KS/A": {
             "capacity": "",
@@ -1806,11 +1795,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Vihreä 10-Core CPU / 10-Core GPU"
+            "name": "iMac Vihreä M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094KS/A": {
             "capacity": "",
@@ -1819,11 +1808,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Sininen 10-Core CPU / 10-Core GPU"
+            "name": "iMac Sininen M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4KS/A": {
             "capacity": "",
@@ -1832,11 +1821,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pinkki 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pinkki M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114KS/A": {
             "capacity": "",
@@ -1845,11 +1834,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Hopea 12-Core CPU / 12-Core GPU"
+            "name": "iMac Hopea M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4KS/A": {
             "capacity": "",
@@ -1858,11 +1847,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Vihreä 12-Core CPU / 12-Core GPU"
+            "name": "iMac Vihreä M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4KS/A": {
             "capacity": "",
@@ -1871,11 +1860,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Sininen 12-Core CPU / 12-Core GPU"
+            "name": "iMac Sininen M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4KS/A": {
             "capacity": "",
@@ -1884,11 +1873,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pinkki 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pinkki M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/fi/shop/buy-mac/imac"
@@ -1904,11 +1893,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Argent 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Argent M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084FN/A": {
             "capacity": "",
@@ -1917,11 +1906,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Vert 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Vert M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094FN/A": {
             "capacity": "",
@@ -1930,11 +1919,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Bleu 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Bleu M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4FN/A": {
             "capacity": "",
@@ -1945,9 +1934,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "un iMac Rose 10-Core CPU / 10-Core GPU"
+            "name": "un iMac Rose M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114FN/A": {
             "capacity": "",
@@ -1956,11 +1945,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Argent 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Argent M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4FN/A": {
             "capacity": "",
@@ -1969,11 +1958,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Vert 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Vert M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4FN/A": {
             "capacity": "",
@@ -1982,11 +1971,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Bleu 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Bleu M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4FN/A": {
             "capacity": "",
@@ -1995,11 +1984,11 @@
             "family": "mac",
             "familyName": "un iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "un iMac Rose 12-Core CPU / 12-Core GPU"
+            "name": "un iMac Rose M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/fr/shop/buy-mac/imac"
@@ -2015,11 +2004,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Silver 10-Core CPU / 10-Core GPU"
+            "name": "iMac Silver M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084ZP/A": {
             "capacity": "",
@@ -2028,11 +2017,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Green 10-Core CPU / 10-Core GPU"
+            "name": "iMac Green M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094ZP/A": {
             "capacity": "",
@@ -2041,11 +2030,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blue 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blue M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4ZP/A": {
             "capacity": "",
@@ -2054,11 +2043,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pink 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pink M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114ZP/A": {
             "capacity": "",
@@ -2067,11 +2056,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Silver 12-Core CPU / 12-Core GPU"
+            "name": "iMac Silver M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4ZP/A": {
             "capacity": "",
@@ -2080,11 +2069,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Green 12-Core CPU / 12-Core GPU"
+            "name": "iMac Green M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4ZP/A": {
             "capacity": "",
@@ -2095,9 +2084,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blue 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blue M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4ZP/A": {
             "capacity": "",
@@ -2106,11 +2095,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pink 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pink M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/hk/shop/buy-mac/imac"
@@ -2126,11 +2115,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Silver 10-Core CPU / 10-Core GPU"
+            "name": "iMac Silver M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084HN/A": {
             "capacity": "",
@@ -2139,11 +2128,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Green 10-Core CPU / 10-Core GPU"
+            "name": "iMac Green M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094HN/A": {
             "capacity": "",
@@ -2152,11 +2141,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blue 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blue M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4HN/A": {
             "capacity": "",
@@ -2165,11 +2154,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pink 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pink M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114HN/A": {
             "capacity": "",
@@ -2178,11 +2167,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Silver 12-Core CPU / 12-Core GPU"
+            "name": "iMac Silver M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4HN/A": {
             "capacity": "",
@@ -2191,11 +2180,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Green 12-Core CPU / 12-Core GPU"
+            "name": "iMac Green M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4HN/A": {
             "capacity": "",
@@ -2204,11 +2193,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blue 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blue M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4HN/A": {
             "capacity": "",
@@ -2219,9 +2208,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pink 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pink M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/in/shop/buy-mac/imac"
@@ -2237,11 +2226,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Argento 10-Core CPU / 10-Core GPU"
+            "name": "iMac Argento M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084T/A": {
             "capacity": "",
@@ -2252,9 +2241,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Verde 10-Core CPU / 10-Core GPU"
+            "name": "iMac Verde M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094T/A": {
             "capacity": "",
@@ -2263,11 +2252,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blu 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blu M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4T/A": {
             "capacity": "",
@@ -2276,11 +2265,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Rosa 10-Core CPU / 10-Core GPU"
+            "name": "iMac Rosa M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114T/A": {
             "capacity": "",
@@ -2289,11 +2278,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Argento 12-Core CPU / 12-Core GPU"
+            "name": "iMac Argento M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4T/A": {
             "capacity": "",
@@ -2302,11 +2291,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Verde 12-Core CPU / 12-Core GPU"
+            "name": "iMac Verde M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4T/A": {
             "capacity": "",
@@ -2315,11 +2304,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blu 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blu M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4T/A": {
             "capacity": "",
@@ -2328,11 +2317,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Rosa 12-Core CPU / 12-Core GPU"
+            "name": "iMac Rosa M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/it/shop/buy-mac/imac"
@@ -2348,11 +2337,11 @@
             "family": "mac",
             "familyName": "iMacを",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMacを シルバー 10-Core CPU / 10-Core GPU"
+            "name": "iMacを シルバー M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084J/A": {
             "capacity": "",
@@ -2361,11 +2350,11 @@
             "family": "mac",
             "familyName": "iMacを",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMacを グリーン 10-Core CPU / 10-Core GPU"
+            "name": "iMacを グリーン M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094J/A": {
             "capacity": "",
@@ -2374,11 +2363,11 @@
             "family": "mac",
             "familyName": "iMacを",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMacを ブルー 10-Core CPU / 10-Core GPU"
+            "name": "iMacを ブルー M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4J/A": {
             "capacity": "",
@@ -2387,11 +2376,11 @@
             "family": "mac",
             "familyName": "iMacを",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMacを ピンク 10-Core CPU / 10-Core GPU"
+            "name": "iMacを ピンク M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114J/A": {
             "capacity": "",
@@ -2400,11 +2389,11 @@
             "family": "mac",
             "familyName": "iMacを",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMacを シルバー 12-Core CPU / 12-Core GPU"
+            "name": "iMacを シルバー M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4J/A": {
             "capacity": "",
@@ -2413,11 +2402,11 @@
             "family": "mac",
             "familyName": "iMacを",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMacを グリーン 12-Core CPU / 12-Core GPU"
+            "name": "iMacを グリーン M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4J/A": {
             "capacity": "",
@@ -2426,11 +2415,11 @@
             "family": "mac",
             "familyName": "iMacを",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMacを ブルー 12-Core CPU / 12-Core GPU"
+            "name": "iMacを ブルー M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4J/A": {
             "capacity": "",
@@ -2439,11 +2428,11 @@
             "family": "mac",
             "familyName": "iMacを",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMacを ピンク 12-Core CPU / 12-Core GPU"
+            "name": "iMacを ピンク M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/jp/shop/buy-mac/imac"
@@ -2459,11 +2448,11 @@
             "family": "mac",
             "familyName": "iMac 하기",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac 하기 실버 10-Core CPU / 10-Core GPU"
+            "name": "iMac 하기 실버 M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084KH/A": {
             "capacity": "",
@@ -2472,11 +2461,11 @@
             "family": "mac",
             "familyName": "iMac 하기",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac 하기 그린 10-Core CPU / 10-Core GPU"
+            "name": "iMac 하기 그린 M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094KH/A": {
             "capacity": "",
@@ -2485,11 +2474,11 @@
             "family": "mac",
             "familyName": "iMac 하기",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac 하기 블루 10-Core CPU / 10-Core GPU"
+            "name": "iMac 하기 블루 M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4KH/A": {
             "capacity": "",
@@ -2498,11 +2487,11 @@
             "family": "mac",
             "familyName": "iMac 하기",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac 하기 핑크 10-Core CPU / 10-Core GPU"
+            "name": "iMac 하기 핑크 M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114KH/A": {
             "capacity": "",
@@ -2511,11 +2500,11 @@
             "family": "mac",
             "familyName": "iMac 하기",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac 하기 실버 12-Core CPU / 12-Core GPU"
+            "name": "iMac 하기 실버 M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4KH/A": {
             "capacity": "",
@@ -2524,11 +2513,11 @@
             "family": "mac",
             "familyName": "iMac 하기",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac 하기 그린 12-Core CPU / 12-Core GPU"
+            "name": "iMac 하기 그린 M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4KH/A": {
             "capacity": "",
@@ -2537,11 +2526,11 @@
             "family": "mac",
             "familyName": "iMac 하기",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac 하기 블루 12-Core CPU / 12-Core GPU"
+            "name": "iMac 하기 블루 M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4KH/A": {
             "capacity": "",
@@ -2550,11 +2539,11 @@
             "family": "mac",
             "familyName": "iMac 하기",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac 하기 핑크 12-Core CPU / 12-Core GPU"
+            "name": "iMac 하기 핑크 M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/kr/shop/buy-mac/imac"
@@ -2570,11 +2559,11 @@
             "family": "mac",
             "familyName": "Compra la iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Compra la iMac Color plata 10-Core CPU / 10-Core GPU"
+            "name": "Compra la iMac Color plata M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084E/A": {
             "capacity": "",
@@ -2583,11 +2572,11 @@
             "family": "mac",
             "familyName": "Compra la iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Compra la iMac Verde 10-Core CPU / 10-Core GPU"
+            "name": "Compra la iMac Verde M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094E/A": {
             "capacity": "",
@@ -2596,11 +2585,11 @@
             "family": "mac",
             "familyName": "Compra la iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Compra la iMac Azul 10-Core CPU / 10-Core GPU"
+            "name": "Compra la iMac Azul M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4E/A": {
             "capacity": "",
@@ -2609,11 +2598,11 @@
             "family": "mac",
             "familyName": "Compra la iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Compra la iMac Rosa 10-Core CPU / 10-Core GPU"
+            "name": "Compra la iMac Rosa M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114E/A": {
             "capacity": "",
@@ -2622,11 +2611,11 @@
             "family": "mac",
             "familyName": "Compra la iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Compra la iMac Color plata 12-Core CPU / 12-Core GPU"
+            "name": "Compra la iMac Color plata M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4E/A": {
             "capacity": "",
@@ -2635,11 +2624,11 @@
             "family": "mac",
             "familyName": "Compra la iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Compra la iMac Verde 12-Core CPU / 12-Core GPU"
+            "name": "Compra la iMac Verde M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4E/A": {
             "capacity": "",
@@ -2648,11 +2637,11 @@
             "family": "mac",
             "familyName": "Compra la iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Compra la iMac Azul 12-Core CPU / 12-Core GPU"
+            "name": "Compra la iMac Azul M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4E/A": {
             "capacity": "",
@@ -2661,11 +2650,11 @@
             "family": "mac",
             "familyName": "Compra la iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Compra la iMac Rosa 12-Core CPU / 12-Core GPU"
+            "name": "Compra la iMac Rosa M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/mx/shop/buy-mac/imac"
@@ -2681,11 +2670,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Silver 10-Core CPU / 10-Core GPU"
+            "name": "iMac Silver M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084ZP/A": {
             "capacity": "",
@@ -2696,9 +2685,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Green 10-Core CPU / 10-Core GPU"
+            "name": "iMac Green M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094ZP/A": {
             "capacity": "",
@@ -2707,11 +2696,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blue 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blue M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4ZP/A": {
             "capacity": "",
@@ -2720,11 +2709,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pink 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pink M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114ZP/A": {
             "capacity": "",
@@ -2733,11 +2722,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Silver 12-Core CPU / 12-Core GPU"
+            "name": "iMac Silver M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4ZP/A": {
             "capacity": "",
@@ -2746,11 +2735,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Green 12-Core CPU / 12-Core GPU"
+            "name": "iMac Green M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4ZP/A": {
             "capacity": "",
@@ -2759,11 +2748,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blue 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blue M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4ZP/A": {
             "capacity": "",
@@ -2772,11 +2761,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pink 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pink M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/my/shop/buy-mac/imac"
@@ -2792,11 +2781,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Koop iMac Zilver 10-Core CPU / 10-Core GPU"
+            "name": "Koop iMac Zilver M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084N/A": {
             "capacity": "",
@@ -2805,11 +2794,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Koop iMac Groen 10-Core CPU / 10-Core GPU"
+            "name": "Koop iMac Groen M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094N/A": {
             "capacity": "",
@@ -2820,9 +2809,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Koop iMac Blauw 10-Core CPU / 10-Core GPU"
+            "name": "Koop iMac Blauw M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4N/A": {
             "capacity": "",
@@ -2831,11 +2820,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Koop iMac Roze 10-Core CPU / 10-Core GPU"
+            "name": "Koop iMac Roze M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114N/A": {
             "capacity": "",
@@ -2844,11 +2833,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Koop iMac Zilver 12-Core CPU / 12-Core GPU"
+            "name": "Koop iMac Zilver M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4N/A": {
             "capacity": "",
@@ -2857,11 +2846,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Koop iMac Groen 12-Core CPU / 12-Core GPU"
+            "name": "Koop iMac Groen M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4N/A": {
             "capacity": "",
@@ -2870,11 +2859,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Koop iMac Blauw 12-Core CPU / 12-Core GPU"
+            "name": "Koop iMac Blauw M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4N/A": {
             "capacity": "",
@@ -2883,11 +2872,11 @@
             "family": "mac",
             "familyName": "Koop iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Koop iMac Roze 12-Core CPU / 12-Core GPU"
+            "name": "Koop iMac Roze M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/nl/shop/buy-mac/imac"
@@ -2903,11 +2892,11 @@
             "family": "mac",
             "familyName": "Kjøp iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Kjøp iMac sølv 10-Core CPU / 10-Core GPU"
+            "name": "Kjøp iMac sølv M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084H/A": {
             "capacity": "",
@@ -2916,11 +2905,11 @@
             "family": "mac",
             "familyName": "Kjøp iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Kjøp iMac grønn 10-Core CPU / 10-Core GPU"
+            "name": "Kjøp iMac grønn M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094H/A": {
             "capacity": "",
@@ -2929,11 +2918,11 @@
             "family": "mac",
             "familyName": "Kjøp iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Kjøp iMac blå 10-Core CPU / 10-Core GPU"
+            "name": "Kjøp iMac blå M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4H/A": {
             "capacity": "",
@@ -2942,11 +2931,11 @@
             "family": "mac",
             "familyName": "Kjøp iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "Kjøp iMac rosa 10-Core CPU / 10-Core GPU"
+            "name": "Kjøp iMac rosa M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114H/A": {
             "capacity": "",
@@ -2955,11 +2944,11 @@
             "family": "mac",
             "familyName": "Kjøp iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Kjøp iMac sølv 12-Core CPU / 12-Core GPU"
+            "name": "Kjøp iMac sølv M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4H/A": {
             "capacity": "",
@@ -2968,11 +2957,11 @@
             "family": "mac",
             "familyName": "Kjøp iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Kjøp iMac grønn 12-Core CPU / 12-Core GPU"
+            "name": "Kjøp iMac grønn M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4H/A": {
             "capacity": "",
@@ -2981,11 +2970,11 @@
             "family": "mac",
             "familyName": "Kjøp iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Kjøp iMac blå 12-Core CPU / 12-Core GPU"
+            "name": "Kjøp iMac blå M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4H/A": {
             "capacity": "",
@@ -2994,11 +2983,11 @@
             "family": "mac",
             "familyName": "Kjøp iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "Kjøp iMac rosa 12-Core CPU / 12-Core GPU"
+            "name": "Kjøp iMac rosa M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/no/shop/buy-mac/imac"
@@ -3014,11 +3003,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Silver 10-Core CPU / 10-Core GPU"
+            "name": "iMac Silver M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084AB/A": {
             "capacity": "",
@@ -3027,11 +3016,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Green 10-Core CPU / 10-Core GPU"
+            "name": "iMac Green M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094AB/A": {
             "capacity": "",
@@ -3040,11 +3029,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blue 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blue M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4AB/A": {
             "capacity": "",
@@ -3053,11 +3042,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pink 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pink M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114AB/A": {
             "capacity": "",
@@ -3066,11 +3055,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Silver 12-Core CPU / 12-Core GPU"
+            "name": "iMac Silver M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4AB/A": {
             "capacity": "",
@@ -3079,11 +3068,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Green 12-Core CPU / 12-Core GPU"
+            "name": "iMac Green M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4AB/A": {
             "capacity": "",
@@ -3092,11 +3081,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blue 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blue M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4AB/A": {
             "capacity": "",
@@ -3105,11 +3094,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pink 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pink M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/sa/shop/buy-mac/imac"
@@ -3127,9 +3116,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac silver 10-Core CPU / 10-Core GPU"
+            "name": "iMac silver M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084KS/A": {
             "capacity": "",
@@ -3138,11 +3127,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac grön 10-Core CPU / 10-Core GPU"
+            "name": "iMac grön M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094KS/A": {
             "capacity": "",
@@ -3151,11 +3140,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac blå 10-Core CPU / 10-Core GPU"
+            "name": "iMac blå M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4KS/A": {
             "capacity": "",
@@ -3164,11 +3153,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac rosa 10-Core CPU / 10-Core GPU"
+            "name": "iMac rosa M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114KS/A": {
             "capacity": "",
@@ -3177,11 +3166,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac silver 12-Core CPU / 12-Core GPU"
+            "name": "iMac silver M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4KS/A": {
             "capacity": "",
@@ -3190,11 +3179,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac grön 12-Core CPU / 12-Core GPU"
+            "name": "iMac grön M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4KS/A": {
             "capacity": "",
@@ -3203,11 +3192,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac blå 12-Core CPU / 12-Core GPU"
+            "name": "iMac blå M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4KS/A": {
             "capacity": "",
@@ -3216,11 +3205,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac rosa 12-Core CPU / 12-Core GPU"
+            "name": "iMac rosa M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/se/shop/buy-mac/imac"
@@ -3236,11 +3225,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Silver 10-Core CPU / 10-Core GPU"
+            "name": "iMac Silver M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084ZP/A": {
             "capacity": "",
@@ -3249,11 +3238,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Green 10-Core CPU / 10-Core GPU"
+            "name": "iMac Green M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094ZP/A": {
             "capacity": "",
@@ -3262,11 +3251,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blue 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blue M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4ZP/A": {
             "capacity": "",
@@ -3275,11 +3264,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pink 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pink M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114ZP/A": {
             "capacity": "",
@@ -3288,11 +3277,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Silver 12-Core CPU / 12-Core GPU"
+            "name": "iMac Silver M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4ZP/A": {
             "capacity": "",
@@ -3301,11 +3290,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Green 12-Core CPU / 12-Core GPU"
+            "name": "iMac Green M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4ZP/A": {
             "capacity": "",
@@ -3314,11 +3303,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blue 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blue M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4ZP/A": {
             "capacity": "",
@@ -3329,9 +3318,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pink 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pink M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/sg/shop/buy-mac/imac"
@@ -3347,11 +3336,11 @@
             "family": "mac",
             "familyName": "ซื้อ iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "ซื้อ iMac เงิน 10-Core CPU / 10-Core GPU"
+            "name": "ซื้อ iMac เงิน M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084TH/A": {
             "capacity": "",
@@ -3360,11 +3349,11 @@
             "family": "mac",
             "familyName": "ซื้อ iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "ซื้อ iMac เขียว 10-Core CPU / 10-Core GPU"
+            "name": "ซื้อ iMac เขียว M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094TH/A": {
             "capacity": "",
@@ -3373,11 +3362,11 @@
             "family": "mac",
             "familyName": "ซื้อ iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "ซื้อ iMac ฟ้า 10-Core CPU / 10-Core GPU"
+            "name": "ซื้อ iMac ฟ้า M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4TH/A": {
             "capacity": "",
@@ -3386,11 +3375,11 @@
             "family": "mac",
             "familyName": "ซื้อ iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "ซื้อ iMac ชมพู 10-Core CPU / 10-Core GPU"
+            "name": "ซื้อ iMac ชมพู M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114TH/A": {
             "capacity": "",
@@ -3399,11 +3388,11 @@
             "family": "mac",
             "familyName": "ซื้อ iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "ซื้อ iMac เงิน 12-Core CPU / 12-Core GPU"
+            "name": "ซื้อ iMac เงิน M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4TH/A": {
             "capacity": "",
@@ -3412,11 +3401,11 @@
             "family": "mac",
             "familyName": "ซื้อ iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "ซื้อ iMac เขียว 12-Core CPU / 12-Core GPU"
+            "name": "ซื้อ iMac เขียว M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4TH/A": {
             "capacity": "",
@@ -3425,11 +3414,11 @@
             "family": "mac",
             "familyName": "ซื้อ iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "ซื้อ iMac ฟ้า 12-Core CPU / 12-Core GPU"
+            "name": "ซื้อ iMac ฟ้า M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4TH/A": {
             "capacity": "",
@@ -3440,9 +3429,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "ซื้อ iMac ชมพู 12-Core CPU / 12-Core GPU"
+            "name": "ซื้อ iMac ชมพู M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/th/shop/buy-mac/imac"
@@ -3458,11 +3447,11 @@
             "family": "mac",
             "familyName": "iMac ın",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac ın Gümüş 10-Core CPU / 10-Core GPU"
+            "name": "iMac ın Gümüş M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084TU/A": {
             "capacity": "",
@@ -3471,11 +3460,11 @@
             "family": "mac",
             "familyName": "iMac ın",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac ın Yeşil 10-Core CPU / 10-Core GPU"
+            "name": "iMac ın Yeşil M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094TU/A": {
             "capacity": "",
@@ -3486,9 +3475,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac ın Mavi 10-Core CPU / 10-Core GPU"
+            "name": "iMac ın Mavi M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4TU/A": {
             "capacity": "",
@@ -3497,11 +3486,11 @@
             "family": "mac",
             "familyName": "iMac ın",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac ın Pembe 10-Core CPU / 10-Core GPU"
+            "name": "iMac ın Pembe M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114TU/A": {
             "capacity": "",
@@ -3510,11 +3499,11 @@
             "family": "mac",
             "familyName": "iMac ın",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac ın Gümüş 12-Core CPU / 12-Core GPU"
+            "name": "iMac ın Gümüş M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4TU/A": {
             "capacity": "",
@@ -3523,11 +3512,11 @@
             "family": "mac",
             "familyName": "iMac ın",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac ın Yeşil 12-Core CPU / 12-Core GPU"
+            "name": "iMac ın Yeşil M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4TU/A": {
             "capacity": "",
@@ -3536,11 +3525,11 @@
             "family": "mac",
             "familyName": "iMac ın",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac ın Mavi 12-Core CPU / 12-Core GPU"
+            "name": "iMac ın Mavi M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4TU/A": {
             "capacity": "",
@@ -3549,11 +3538,11 @@
             "family": "mac",
             "familyName": "iMac ın",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac ın Pembe 12-Core CPU / 12-Core GPU"
+            "name": "iMac ın Pembe M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/tr/shop/buy-mac/imac"
@@ -3569,11 +3558,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac 銀色 10-Core CPU / 10-Core GPU"
+            "name": "iMac 銀色 M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084TA/A": {
             "capacity": "",
@@ -3582,11 +3571,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac 綠色 10-Core CPU / 10-Core GPU"
+            "name": "iMac 綠色 M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094TA/A": {
             "capacity": "",
@@ -3595,11 +3584,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac 藍色 10-Core CPU / 10-Core GPU"
+            "name": "iMac 藍色 M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4TA/A": {
             "capacity": "",
@@ -3608,11 +3597,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac 粉紅色 10-Core CPU / 10-Core GPU"
+            "name": "iMac 粉紅色 M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114TA/A": {
             "capacity": "",
@@ -3621,11 +3610,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac 銀色 12-Core CPU / 12-Core GPU"
+            "name": "iMac 銀色 M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4TA/A": {
             "capacity": "",
@@ -3634,11 +3623,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac 綠色 12-Core CPU / 12-Core GPU"
+            "name": "iMac 綠色 M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4TA/A": {
             "capacity": "",
@@ -3647,11 +3636,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac 藍色 12-Core CPU / 12-Core GPU"
+            "name": "iMac 藍色 M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4TA/A": {
             "capacity": "",
@@ -3660,11 +3649,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac 粉紅色 12-Core CPU / 12-Core GPU"
+            "name": "iMac 粉紅色 M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/tw/shop/buy-mac/imac"
@@ -3680,11 +3669,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Silver 10-Core CPU / 10-Core GPU"
+            "name": "iMac Silver M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084B/A": {
             "capacity": "",
@@ -3693,11 +3682,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Green 10-Core CPU / 10-Core GPU"
+            "name": "iMac Green M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094B/A": {
             "capacity": "",
@@ -3706,11 +3695,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blue 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blue M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4B/A": {
             "capacity": "",
@@ -3719,11 +3708,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pink 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pink M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114B/A": {
             "capacity": "",
@@ -3732,11 +3721,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Silver 12-Core CPU / 12-Core GPU"
+            "name": "iMac Silver M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4B/A": {
             "capacity": "",
@@ -3745,11 +3734,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Green 12-Core CPU / 12-Core GPU"
+            "name": "iMac Green M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4B/A": {
             "capacity": "",
@@ -3760,9 +3749,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blue 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blue M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4B/A": {
             "capacity": "",
@@ -3771,11 +3760,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pink 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pink M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/uk/shop/buy-mac/imac"
@@ -3791,11 +3780,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Silver 10-Core CPU / 10-Core GPU"
+            "name": "iMac Silver M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH084LL/A": {
             "capacity": "",
@@ -3804,11 +3793,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Green 10-Core CPU / 10-Core GPU"
+            "name": "iMac Green M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH094LL/A": {
             "capacity": "",
@@ -3817,11 +3806,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Blue 10-Core CPU / 10-Core GPU"
+            "name": "iMac Blue M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH0A4LL/A": {
             "capacity": "",
@@ -3832,9 +3821,9 @@
             "metadata": {
               "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "10-Core CPU / 10-Core GPU"
+              "processorDisplay": "M6 (10-Core CPU / 10-Core GPU)"
             },
-            "name": "iMac Pink 10-Core CPU / 10-Core GPU"
+            "name": "iMac Pink M6 (10-Core CPU / 10-Core GPU)"
           },
           "MH114LL/A": {
             "capacity": "",
@@ -3843,11 +3832,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Silver 12-Core CPU / 12-Core GPU"
+            "name": "iMac Silver M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH174LL/A": {
             "capacity": "",
@@ -3856,11 +3845,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Yellow 12-Core CPU / 12-Core GPU"
+            "name": "iMac Yellow M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1D4LL/A": {
             "capacity": "",
@@ -3869,11 +3858,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_GREEN_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Green 12-Core CPU / 12-Core GPU"
+            "name": "iMac Green M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1H4LL/A": {
             "capacity": "",
@@ -3882,11 +3871,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_SILVER_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_BLUE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Blue 12-Core CPU / 12-Core GPU"
+            "name": "iMac Blue M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1P4LL/A": {
             "capacity": "",
@@ -3895,11 +3884,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Pink 12-Core CPU / 12-Core GPU"
+            "name": "iMac Pink M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH1W4LL/A": {
             "capacity": "",
@@ -3908,11 +3897,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PINK_BBU_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_PURPLE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Purple 12-Core CPU / 12-Core GPU"
+            "name": "iMac Purple M6 (12-Core CPU / 12-Core GPU)"
           },
           "MH214LL/A": {
             "capacity": "",
@@ -3921,11 +3910,11 @@
             "family": "mac",
             "familyName": "iMac",
             "metadata": {
-              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_YELLOW_GOO_2026",
+              "containerPartNumber": "RO_IMAC_M6_24INCH_STAND_ORANGE_BBU_2026",
               "isRealPartNumber": true,
-              "processorDisplay": "12-Core CPU / 12-Core GPU"
+              "processorDisplay": "M6 (12-Core CPU / 12-Core GPU)"
             },
-            "name": "iMac Orange 12-Core CPU / 12-Core GPU"
+            "name": "iMac Orange M6 (12-Core CPU / 12-Core GPU)"
           }
         },
         "url": "https://www.apple.com/us/shop/buy-mac/imac"

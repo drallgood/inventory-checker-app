@@ -1,7 +1,7 @@
 {
   "_meta": {
     "family": "watch",
-    "generated_at": "2026-11-15T13:06:36.250556+00:00",
+    "generated_at": "2026-12-05T18:12:58.465893+00:00",
     "regions_scraped": 33,
     "scraper_version": "1.0",
     "token": "apple-watch"
@@ -763,6 +763,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Night Blue",
             "partNumber": "MJJW4AF/A"
+          },
+          "MLH34AF/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH34AF/A"
+          },
+          "MLH54AF/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH54AF/A"
           }
         },
         "url": "https://www.apple.com/ae/shop/buy-watch/apple-watch"
@@ -1202,6 +1238,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Nachtblau",
             "partNumber": "MJJW4ZR/A"
+          },
+          "MLH34ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Natur (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natur (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natur (RED)",
+            "partNumber": "MLH34ZR/A"
+          },
+          "MLH54ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Natur (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natur (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natur (RED)",
+            "partNumber": "MLH54ZR/A"
           }
         },
         "url": "https://www.apple.com/at/shop/buy-watch/apple-watch"
@@ -1641,6 +1713,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Night Blue",
             "partNumber": "MJJW4X/A"
+          },
+          "MLH34X/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH34X/A"
+          },
+          "MLH54X/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH54X/A"
           }
         },
         "url": "https://www.apple.com/au/shop/buy-watch/apple-watch"
@@ -2080,6 +2188,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Bleu nuit",
             "partNumber": "MJJW4ZR/A"
+          },
+          "MLH34ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Naturel (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Naturel (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Naturel (RED)",
+            "partNumber": "MLH34ZR/A"
+          },
+          "MLH54ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Naturel (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Naturel (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Naturel (RED)",
+            "partNumber": "MLH54ZR/A"
           }
         },
         "url": "https://www.apple.com/be-fr/shop/buy-watch/apple-watch"
@@ -2519,6 +2663,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Nachtblauw",
             "partNumber": "MJJW4ZR/A"
+          },
+          "MLH34ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Naturel (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Naturel (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Naturel (RED)",
+            "partNumber": "MLH34ZR/A"
+          },
+          "MLH54ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Naturel (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Naturel (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Naturel (RED)",
+            "partNumber": "MLH54ZR/A"
           }
         },
         "url": "https://www.apple.com/be-nl/shop/buy-watch/apple-watch"
@@ -2958,6 +3138,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Azul-noite",
             "partNumber": "MJJW4BE/A"
+          },
+          "MLH34BE/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH34BE/A"
+          },
+          "MLH54BE/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH54BE/A"
           }
         },
         "url": "https://www.apple.com/br/shop/buy-watch/apple-watch"
@@ -3397,6 +3613,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Night Blue",
             "partNumber": "MJJW4CL/A"
+          },
+          "MLH34CL/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH34CL/A"
+          },
+          "MLH54CL/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH54CL/A"
           }
         },
         "url": "https://www.apple.com/ca/shop/buy-watch/apple-watch"
@@ -3836,6 +4088,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Nachtblau",
             "partNumber": "MJJW4ZR/A"
+          },
+          "MLH34ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Natur (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natur (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natur (RED)",
+            "partNumber": "MLH34ZR/A"
+          },
+          "MLH54ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Natur (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natur (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natur (RED)",
+            "partNumber": "MLH54ZR/A"
           }
         },
         "url": "https://www.apple.com/ch-de/shop/buy-watch/apple-watch"
@@ -4275,6 +4563,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Bleu nuit",
             "partNumber": "MJJW4ZR/A"
+          },
+          "MLH34ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Naturel (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Naturel (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Naturel (RED)",
+            "partNumber": "MLH34ZR/A"
+          },
+          "MLH54ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Naturel (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Naturel (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Naturel (RED)",
+            "partNumber": "MLH54ZR/A"
           }
         },
         "url": "https://www.apple.com/ch-fr/shop/buy-watch/apple-watch"
@@ -4714,6 +5038,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic 夜蓝色",
             "partNumber": "MJKK4CH/B"
+          },
+          "MLH44CH/B": {
+            "capacity": "",
+            "colorDisplay": "原色 (红色系列)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "原色 (红色系列)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium 原色 (红色系列)",
+            "partNumber": "MLH44CH/B"
+          },
+          "MLH64CH/B": {
+            "capacity": "",
+            "colorDisplay": "原色 (红色系列)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "原色 (红色系列)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium 原色 (红色系列)",
+            "partNumber": "MLH64CH/B"
           }
         },
         "url": "https://www.apple.com/cn/shop/buy-watch/apple-watch"
@@ -5153,6 +5513,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Nachtblau",
             "partNumber": "MJJW4ZR/A"
+          },
+          "MLH34ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Natur (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natur (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natur (RED)",
+            "partNumber": "MLH34ZR/A"
+          },
+          "MLH54ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Natur (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natur (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natur (RED)",
+            "partNumber": "MLH54ZR/A"
           }
         },
         "url": "https://www.apple.com/de/shop/buy-watch/apple-watch"
@@ -5592,6 +5988,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic natblå",
             "partNumber": "MJJW4QN/A"
+          },
+          "MLH34QN/A": {
+            "capacity": "",
+            "colorDisplay": "naturlig (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "naturlig (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium naturlig (RED)",
+            "partNumber": "MLH34QN/A"
+          },
+          "MLH54QN/A": {
+            "capacity": "",
+            "colorDisplay": "naturlig (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "naturlig (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium naturlig (RED)",
+            "partNumber": "MLH54QN/A"
           }
         },
         "url": "https://www.apple.com/dk/shop/buy-watch/apple-watch"
@@ -6031,6 +6463,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Azul nocturno",
             "partNumber": "MJJW4QL/A"
+          },
+          "MLH34QL/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH34QL/A"
+          },
+          "MLH54QL/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH54QL/A"
           }
         },
         "url": "https://www.apple.com/es/shop/buy-watch/apple-watch"
@@ -6329,7 +6797,7 @@
           },
           "MJJM4QN/A": {
             "capacity": "",
-            "colorDisplay": "Luonnon­­vaalea",
+            "colorDisplay": "Luonnonvaalea",
             "colorKey": "natural",
             "dimensionScreensize": "",
             "family": "watch",
@@ -6342,7 +6810,7 @@
               "isRealPartNumber": true,
               "sourcePage": "watch"
             },
-            "name": "Apple Watch Series 12 42mm gpscell titanium Luonnon­­vaalea",
+            "name": "Apple Watch Series 12 42mm gpscell titanium Luonnonvaalea",
             "partNumber": "MJJM4QN/A"
           },
           "MJJN4QN/A": {
@@ -6365,7 +6833,7 @@
           },
           "MJJP4QN/A": {
             "capacity": "",
-            "colorDisplay": "Luonnon­­vaalea",
+            "colorDisplay": "Luonnonvaalea",
             "colorKey": "natural",
             "dimensionScreensize": "",
             "family": "watch",
@@ -6378,7 +6846,7 @@
               "isRealPartNumber": true,
               "sourcePage": "watch"
             },
-            "name": "Apple Watch Series 12 46mm gpscell titanium Luonnon­­vaalea",
+            "name": "Apple Watch Series 12 46mm gpscell titanium Luonnonvaalea",
             "partNumber": "MJJP4QN/A"
           },
           "MJJQ4QN/A": {
@@ -6470,6 +6938,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Yönsininen",
             "partNumber": "MJJW4QN/A"
+          },
+          "MLH34QN/A": {
+            "capacity": "",
+            "colorDisplay": "Luonnonvaalea (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Luonnonvaalea (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Luonnonvaalea (RED)",
+            "partNumber": "MLH34QN/A"
+          },
+          "MLH54QN/A": {
+            "capacity": "",
+            "colorDisplay": "Luonnonvaalea (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Luonnonvaalea (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Luonnonvaalea (RED)",
+            "partNumber": "MLH54QN/A"
           }
         },
         "url": "https://www.apple.com/fi/shop/buy-watch/apple-watch"
@@ -6909,6 +7413,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Bleu nuit",
             "partNumber": "MJJW4ZR/A"
+          },
+          "MLH34ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Naturel (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Naturel (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Naturel (RED)",
+            "partNumber": "MLH34ZR/A"
+          },
+          "MLH54ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Naturel (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Naturel (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Naturel (RED)",
+            "partNumber": "MLH54ZR/A"
           }
         },
         "url": "https://www.apple.com/fr/shop/buy-watch/apple-watch"
@@ -7348,6 +7888,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Night Blue",
             "partNumber": "MJJW4X/A"
+          },
+          "MLH34X/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH34X/A"
+          },
+          "MLH54X/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH54X/A"
           }
         },
         "url": "https://www.apple.com/hk/shop/buy-watch/apple-watch"
@@ -7787,6 +8363,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Night Blue",
             "partNumber": "MJJW4HN/A"
+          },
+          "MLH34HN/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH34HN/A"
+          },
+          "MLH54HN/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH54HN/A"
           }
         },
         "url": "https://www.apple.com/in/shop/buy-watch/apple-watch"
@@ -8226,6 +8838,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Blu notturno",
             "partNumber": "MJJW4QL/A"
+          },
+          "MLH34QL/A": {
+            "capacity": "",
+            "colorDisplay": "Naturale (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Naturale (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Naturale (RED)",
+            "partNumber": "MLH34QL/A"
+          },
+          "MLH54QL/A": {
+            "capacity": "",
+            "colorDisplay": "Naturale (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Naturale (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Naturale (RED)",
+            "partNumber": "MLH54QL/A"
           }
         },
         "url": "https://www.apple.com/it/shop/buy-watch/apple-watch"
@@ -8665,6 +9313,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic ナイトブルー",
             "partNumber": "MJJW4X/A"
+          },
+          "MLH34X/A": {
+            "capacity": "",
+            "colorDisplay": "ナチュラル (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "ナチュラル (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium ナチュラル (RED)",
+            "partNumber": "MLH34X/A"
+          },
+          "MLH54X/A": {
+            "capacity": "",
+            "colorDisplay": "ナチュラル (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "ナチュラル (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium ナチュラル (RED)",
+            "partNumber": "MLH54X/A"
           }
         },
         "url": "https://www.apple.com/jp/shop/buy-watch/apple-watch"
@@ -9104,6 +9788,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic 나이트 블루",
             "partNumber": "MJJW4KH/A"
+          },
+          "MLH34KH/A": {
+            "capacity": "",
+            "colorDisplay": "내추럴 (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "내추럴 (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium 내추럴 (RED)",
+            "partNumber": "MLH34KH/A"
+          },
+          "MLH54KH/A": {
+            "capacity": "",
+            "colorDisplay": "내추럴 (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "내추럴 (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium 내추럴 (RED)",
+            "partNumber": "MLH54KH/A"
           }
         },
         "url": "https://www.apple.com/kr/shop/buy-watch/apple-watch"
@@ -9543,6 +10263,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Azul noche",
             "partNumber": "MJJW4BE/A"
+          },
+          "MLH34BE/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH34BE/A"
+          },
+          "MLH54BE/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH54BE/A"
           }
         },
         "url": "https://www.apple.com/mx/shop/buy-watch/apple-watch"
@@ -9982,6 +10738,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Night Blue",
             "partNumber": "MJJW4X/A"
+          },
+          "MLH34X/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH34X/A"
+          },
+          "MLH54X/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH54X/A"
           }
         },
         "url": "https://www.apple.com/my/shop/buy-watch/apple-watch"
@@ -10421,6 +11213,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Nachtblauw",
             "partNumber": "MJJW4ZR/A"
+          },
+          "MLH34ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Naturel (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Naturel (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Naturel (RED)",
+            "partNumber": "MLH34ZR/A"
+          },
+          "MLH54ZR/A": {
+            "capacity": "",
+            "colorDisplay": "Naturel (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Naturel (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Naturel (RED)",
+            "partNumber": "MLH54ZR/A"
           }
         },
         "url": "https://www.apple.com/nl/shop/buy-watch/apple-watch"
@@ -10860,6 +11688,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic nattblå",
             "partNumber": "MJJW4QN/A"
+          },
+          "MLH34QN/A": {
+            "capacity": "",
+            "colorDisplay": "naturlig (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "naturlig (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium naturlig (RED)",
+            "partNumber": "MLH34QN/A"
+          },
+          "MLH54QN/A": {
+            "capacity": "",
+            "colorDisplay": "naturlig (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "naturlig (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium naturlig (RED)",
+            "partNumber": "MLH54QN/A"
           }
         },
         "url": "https://www.apple.com/no/shop/buy-watch/apple-watch"
@@ -11299,6 +12163,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Night Blue",
             "partNumber": "MJJW4AF/A"
+          },
+          "MLH34AF/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH34AF/A"
+          },
+          "MLH54AF/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH54AF/A"
           }
         },
         "url": "https://www.apple.com/sa/shop/buy-watch/apple-watch"
@@ -11738,6 +12638,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic nattblå",
             "partNumber": "MJJW4QN/A"
+          },
+          "MLH34QN/A": {
+            "capacity": "",
+            "colorDisplay": "naturlig (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "naturlig (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium naturlig (RED)",
+            "partNumber": "MLH34QN/A"
+          },
+          "MLH54QN/A": {
+            "capacity": "",
+            "colorDisplay": "naturlig (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "naturlig (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium naturlig (RED)",
+            "partNumber": "MLH54QN/A"
           }
         },
         "url": "https://www.apple.com/se/shop/buy-watch/apple-watch"
@@ -12177,6 +13113,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Night Blue",
             "partNumber": "MJJW4X/A"
+          },
+          "MLH34X/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH34X/A"
+          },
+          "MLH54X/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH54X/A"
           }
         },
         "url": "https://www.apple.com/sg/shop/buy-watch/apple-watch"
@@ -12616,6 +13588,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic ไนท์บลู",
             "partNumber": "MJJW4SA/A"
+          },
+          "MLH34SA/A": {
+            "capacity": "",
+            "colorDisplay": "ธรรมชาติ (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "ธรรมชาติ (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium ธรรมชาติ (RED)",
+            "partNumber": "MLH34SA/A"
+          },
+          "MLH54SA/A": {
+            "capacity": "",
+            "colorDisplay": "ธรรมชาติ (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "ธรรมชาติ (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium ธรรมชาติ (RED)",
+            "partNumber": "MLH54SA/A"
           }
         },
         "url": "https://www.apple.com/th/shop/buy-watch/apple-watch"
@@ -13055,6 +14063,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Metalik Mavi",
             "partNumber": "MJJW4TU/A"
+          },
+          "MLH34TU/A": {
+            "capacity": "",
+            "colorDisplay": "Natürel (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natürel (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natürel (RED)",
+            "partNumber": "MLH34TU/A"
+          },
+          "MLH54TU/A": {
+            "capacity": "",
+            "colorDisplay": "Natürel (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natürel (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natürel (RED)",
+            "partNumber": "MLH54TU/A"
           }
         },
         "url": "https://www.apple.com/tr/shop/buy-watch/apple-watch"
@@ -13494,6 +14538,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic 夜藍色",
             "partNumber": "MJJW4TA/A"
+          },
+          "MLH34TA/A": {
+            "capacity": "",
+            "colorDisplay": "原色 (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "原色 (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium 原色 (RED)",
+            "partNumber": "MLH34TA/A"
+          },
+          "MLH54TA/A": {
+            "capacity": "",
+            "colorDisplay": "原色 (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "原色 (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium 原色 (RED)",
+            "partNumber": "MLH54TA/A"
           }
         },
         "url": "https://www.apple.com/tw/shop/buy-watch/apple-watch"
@@ -13933,6 +15013,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Night Blue",
             "partNumber": "MJJW4MP/A"
+          },
+          "MLH34MP/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH34MP/A"
+          },
+          "MLH54MP/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH54MP/A"
           }
         },
         "url": "https://www.apple.com/uk/shop/buy-watch/apple-watch"
@@ -14372,6 +15488,42 @@
             },
             "name": "Apple Watch Series 12 46mm gpscell ceramic Night Blue",
             "partNumber": "MJJW4LS/A"
+          },
+          "MLH34LS/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "42mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 42mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH34LS/A"
+          },
+          "MLH54LS/A": {
+            "capacity": "",
+            "colorDisplay": "Natural (RED)",
+            "colorKey": "natural_red",
+            "dimensionScreensize": "",
+            "family": "watch",
+            "familyName": "Apple Watch Series 12",
+            "metadata": {
+              "caseMaterial": "titanium",
+              "caseSize": "46mm",
+              "color": "Natural (RED)",
+              "connectivity": "gpscell",
+              "isRealPartNumber": true,
+              "sourcePage": "watch"
+            },
+            "name": "Apple Watch Series 12 46mm gpscell titanium Natural (RED)",
+            "partNumber": "MLH54LS/A"
           }
         },
         "url": "https://www.apple.com/us/shop/buy-watch/apple-watch"

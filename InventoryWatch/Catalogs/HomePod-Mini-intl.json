@@ -1,7 +1,7 @@
 {
   "_meta": {
     "family": "homepod",
-    "generated_at": "2026-11-15T13:26:47.782685+00:00",
+    "generated_at": "2026-12-05T18:31:21.838153+00:00",
     "regions_scraped": 33,
     "scraper_version": "1.0",
     "token": "homepod-mini"
@@ -407,6 +407,20 @@
             },
             "name": "HomePod mini 2 Pink",
             "partNumber": "MGKR4ZD/A"
+          },
+          "ML5M4ZD/A": {
+            "capacity": "",
+            "colorDisplay": "Rot",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Rot",
+            "partNumber": "ML5M4ZD/A"
           }
         },
         "url": "https://www.apple.com/at/shop/buy-homepod/homepod-mini"
@@ -484,6 +498,20 @@
             },
             "name": "HomePod mini 2 Pink",
             "partNumber": "MGKR4X/A"
+          },
+          "ML5M4X/A": {
+            "capacity": "",
+            "colorDisplay": "Red",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Red",
+            "partNumber": "ML5M4X/A"
           }
         },
         "url": "https://www.apple.com/au/shop/buy-homepod/homepod-mini"
@@ -561,6 +589,20 @@
             },
             "name": "HomePod mini 2 Rose",
             "partNumber": "MGKR4ZD/A"
+          },
+          "ML5M4ZD/A": {
+            "capacity": "",
+            "colorDisplay": "Rouge",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Rouge",
+            "partNumber": "ML5M4ZD/A"
           }
         },
         "url": "https://www.apple.com/be-fr/shop/buy-homepod/homepod-mini"
@@ -638,6 +680,20 @@
             },
             "name": "HomePod mini 2 Roze",
             "partNumber": "MGKR4ZD/A"
+          },
+          "ML5M4ZD/A": {
+            "capacity": "",
+            "colorDisplay": "Rood",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Rood",
+            "partNumber": "ML5M4ZD/A"
           }
         },
         "url": "https://www.apple.com/be-nl/shop/buy-homepod/homepod-mini"
@@ -721,6 +777,20 @@
             },
             "name": "HomePod mini 2 Pink",
             "partNumber": "MGKR4AM/A"
+          },
+          "ML5M4AM/A": {
+            "capacity": "",
+            "colorDisplay": "Red",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Red",
+            "partNumber": "ML5M4AM/A"
           }
         },
         "url": "https://www.apple.com/ca/shop/buy-homepod/homepod-mini"
@@ -798,6 +868,20 @@
             },
             "name": "HomePod mini 2 Pink",
             "partNumber": "MGKR4QL/A"
+          },
+          "ML5M4QL/A": {
+            "capacity": "",
+            "colorDisplay": "Rot",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Rot",
+            "partNumber": "ML5M4QL/A"
           }
         },
         "url": "https://www.apple.com/ch-de/shop/buy-homepod/homepod-mini"
@@ -875,6 +959,20 @@
             },
             "name": "HomePod mini 2 Rose",
             "partNumber": "MGKR4QL/A"
+          },
+          "ML5M4QL/A": {
+            "capacity": "",
+            "colorDisplay": "Rouge",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Rouge",
+            "partNumber": "ML5M4QL/A"
           }
         },
         "url": "https://www.apple.com/ch-fr/shop/buy-homepod/homepod-mini"
@@ -889,12 +987,12 @@
             "colorKey": "midnight",
             "dimensionScreensize": "",
             "family": "homepodmini",
-            "familyName": "HomePod mini 2 - Pink",
+            "familyName": "HomePod mini 2",
             "metadata": {
               "isRealPartNumber": true,
               "sourcePage": "homepod"
             },
-            "name": "HomePod mini 2 - Pink 午夜色",
+            "name": "HomePod mini 2 午夜色",
             "partNumber": "MGHJ4CH/A"
           },
           "MGHK4CH/A": {
@@ -903,12 +1001,12 @@
             "colorKey": "white",
             "dimensionScreensize": "",
             "family": "homepodmini",
-            "familyName": "HomePod mini 2 - Pink",
+            "familyName": "HomePod mini 2",
             "metadata": {
               "isRealPartNumber": true,
               "sourcePage": "homepod"
             },
-            "name": "HomePod mini 2 - Pink 白色",
+            "name": "HomePod mini 2 白色",
             "partNumber": "MGHK4CH/A"
           },
           "MGHL4CH/A": {
@@ -917,12 +1015,12 @@
             "colorKey": "green",
             "dimensionScreensize": "",
             "family": "homepodmini",
-            "familyName": "HomePod mini 2 - Pink",
+            "familyName": "HomePod mini 2",
             "metadata": {
               "isRealPartNumber": true,
               "sourcePage": "homepod"
             },
-            "name": "HomePod mini 2 - Pink 绿色",
+            "name": "HomePod mini 2 绿色",
             "partNumber": "MGHL4CH/A"
           },
           "MGHM4CH/A": {
@@ -931,12 +1029,12 @@
             "colorKey": "blue",
             "dimensionScreensize": "",
             "family": "homepodmini",
-            "familyName": "HomePod mini 2 - Pink",
+            "familyName": "HomePod mini 2",
             "metadata": {
               "isRealPartNumber": true,
               "sourcePage": "homepod"
             },
-            "name": "HomePod mini 2 - Pink 蓝色",
+            "name": "HomePod mini 2 蓝色",
             "partNumber": "MGHM4CH/A"
           },
           "MGKR4CH/A": {
@@ -945,13 +1043,27 @@
             "colorKey": "pink",
             "dimensionScreensize": "",
             "family": "homepodmini",
-            "familyName": "HomePod mini 2 - Pink",
+            "familyName": "HomePod mini 2",
             "metadata": {
               "isRealPartNumber": true,
               "sourcePage": "homepod"
             },
-            "name": "HomePod mini 2 - Pink 粉色",
+            "name": "HomePod mini 2 粉色",
             "partNumber": "MGKR4CH/A"
+          },
+          "ML5M4CH/A": {
+            "capacity": "",
+            "colorDisplay": "红色",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 红色",
+            "partNumber": "ML5M4CH/A"
           }
         },
         "url": "https://www.apple.com/cn/shop/buy-homepod/homepod-mini"
@@ -1029,6 +1141,20 @@
             },
             "name": "HomePod mini 2 Pink",
             "partNumber": "MGKR4ZD/A"
+          },
+          "ML5M4ZD/A": {
+            "capacity": "",
+            "colorDisplay": "Rot",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Rot",
+            "partNumber": "ML5M4ZD/A"
           }
         },
         "url": "https://www.apple.com/de/shop/buy-homepod/homepod-mini"
@@ -1106,6 +1232,20 @@
             },
             "name": "HomePod mini 2 lyserød",
             "partNumber": "MGKR4QN/A"
+          },
+          "ML5M4QN/A": {
+            "capacity": "",
+            "colorDisplay": "rød",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 rød",
+            "partNumber": "ML5M4QN/A"
           }
         },
         "url": "https://www.apple.com/dk/shop/buy-homepod/homepod-mini"
@@ -1183,6 +1323,20 @@
             },
             "name": "HomePod mini 2 Rosa",
             "partNumber": "MGKR4QL/A"
+          },
+          "ML5M4QL/A": {
+            "capacity": "",
+            "colorDisplay": "Rojo",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Rojo",
+            "partNumber": "ML5M4QL/A"
           }
         },
         "url": "https://www.apple.com/es/shop/buy-homepod/homepod-mini"
@@ -1260,6 +1414,20 @@
             },
             "name": "HomePod mini 2 Pinkki",
             "partNumber": "MGKR4QN/A"
+          },
+          "ML5M4QN/A": {
+            "capacity": "",
+            "colorDisplay": "Punainen",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Punainen",
+            "partNumber": "ML5M4QN/A"
           }
         },
         "url": "https://www.apple.com/fi/shop/buy-homepod/homepod-mini"
@@ -1337,6 +1505,20 @@
             },
             "name": "HomePod mini 2 Rose",
             "partNumber": "MGKR4ZD/A"
+          },
+          "ML5M4ZD/A": {
+            "capacity": "",
+            "colorDisplay": "Rouge",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Rouge",
+            "partNumber": "ML5M4ZD/A"
           }
         },
         "url": "https://www.apple.com/fr/shop/buy-homepod/homepod-mini"
@@ -1414,6 +1596,20 @@
             },
             "name": "HomePod mini 2 Pink",
             "partNumber": "MGKR4ZP/A"
+          },
+          "ML5M4ZP/A": {
+            "capacity": "",
+            "colorDisplay": "Red",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Red",
+            "partNumber": "ML5M4ZP/A"
           }
         },
         "url": "https://www.apple.com/hk/shop/buy-homepod/homepod-mini"
@@ -1491,6 +1687,20 @@
             },
             "name": "HomePod mini 2 Pink",
             "partNumber": "MGKR4HN/A"
+          },
+          "ML5M4HN/A": {
+            "capacity": "",
+            "colorDisplay": "Red",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Red",
+            "partNumber": "ML5M4HN/A"
           }
         },
         "url": "https://www.apple.com/in/shop/buy-homepod/homepod-mini"
@@ -1568,6 +1778,20 @@
             },
             "name": "HomePod mini 2 Rosa",
             "partNumber": "MGKR4QL/A"
+          },
+          "ML5M4QL/A": {
+            "capacity": "",
+            "colorDisplay": "Rosso",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Rosso",
+            "partNumber": "ML5M4QL/A"
           }
         },
         "url": "https://www.apple.com/it/shop/buy-homepod/homepod-mini"
@@ -1645,6 +1869,20 @@
             },
             "name": "HomePod mini 2 ピンク",
             "partNumber": "MGKR4J/A"
+          },
+          "ML5M4J/A": {
+            "capacity": "",
+            "colorDisplay": "レッド",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 レッド",
+            "partNumber": "ML5M4J/A"
           }
         },
         "url": "https://www.apple.com/jp/shop/buy-homepod/homepod-mini"
@@ -1728,6 +1966,20 @@
             },
             "name": "HomePod mini 2 Rosa",
             "partNumber": "MGKR4LZ/A"
+          },
+          "ML5M4LZ/A": {
+            "capacity": "",
+            "colorDisplay": "Rojo",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Rojo",
+            "partNumber": "ML5M4LZ/A"
           }
         },
         "url": "https://www.apple.com/mx/shop/buy-homepod/homepod-mini"
@@ -1805,6 +2057,20 @@
             },
             "name": "HomePod mini 2 Pink",
             "partNumber": "MGKR4ZP/A"
+          },
+          "ML5M4ZP/A": {
+            "capacity": "",
+            "colorDisplay": "Red",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Red",
+            "partNumber": "ML5M4ZP/A"
           }
         },
         "url": "https://www.apple.com/my/shop/buy-homepod/homepod-mini"
@@ -1882,6 +2148,20 @@
             },
             "name": "HomePod mini 2 Roze",
             "partNumber": "MGKR4ZD/A"
+          },
+          "ML5M4ZD/A": {
+            "capacity": "",
+            "colorDisplay": "Rood",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Rood",
+            "partNumber": "ML5M4ZD/A"
           }
         },
         "url": "https://www.apple.com/nl/shop/buy-homepod/homepod-mini"
@@ -1959,6 +2239,20 @@
             },
             "name": "HomePod mini 2 rosa",
             "partNumber": "MGKR4QN/A"
+          },
+          "ML5M4QN/A": {
+            "capacity": "",
+            "colorDisplay": "rød",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 rød",
+            "partNumber": "ML5M4QN/A"
           }
         },
         "url": "https://www.apple.com/no/shop/buy-homepod/homepod-mini"
@@ -2042,6 +2336,20 @@
             },
             "name": "HomePod mini 2 rosa",
             "partNumber": "MGKR4QN/A"
+          },
+          "ML5M4QN/A": {
+            "capacity": "",
+            "colorDisplay": "röd",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 röd",
+            "partNumber": "ML5M4QN/A"
           }
         },
         "url": "https://www.apple.com/se/shop/buy-homepod/homepod-mini"
@@ -2119,6 +2427,20 @@
             },
             "name": "HomePod mini 2 Pink",
             "partNumber": "MGKR4ZP/A"
+          },
+          "ML5M4ZP/A": {
+            "capacity": "",
+            "colorDisplay": "Red",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Red",
+            "partNumber": "ML5M4ZP/A"
           }
         },
         "url": "https://www.apple.com/sg/shop/buy-homepod/homepod-mini"
@@ -2196,6 +2518,20 @@
             },
             "name": "HomePod mini 2 ชมพู",
             "partNumber": "MGKR4TH/A"
+          },
+          "ML5M4TH/A": {
+            "capacity": "",
+            "colorDisplay": "แดง",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 แดง",
+            "partNumber": "ML5M4TH/A"
           }
         },
         "url": "https://www.apple.com/th/shop/buy-homepod/homepod-mini"
@@ -2273,6 +2609,20 @@
             },
             "name": "HomePod mini 2 Pembe",
             "partNumber": "MGKR4TU/A"
+          },
+          "ML5M4TU/A": {
+            "capacity": "",
+            "colorDisplay": "Kırmızı",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Kırmızı",
+            "partNumber": "ML5M4TU/A"
           }
         },
         "url": "https://www.apple.com/tr/shop/buy-homepod/homepod-mini"
@@ -2350,6 +2700,20 @@
             },
             "name": "HomePod mini 2 粉紅色",
             "partNumber": "MGKR4TA/A"
+          },
+          "ML5M4TA/A": {
+            "capacity": "",
+            "colorDisplay": "紅色",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 紅色",
+            "partNumber": "ML5M4TA/A"
           }
         },
         "url": "https://www.apple.com/tw/shop/buy-homepod/homepod-mini"
@@ -2427,6 +2791,20 @@
             },
             "name": "HomePod mini 2 Pink",
             "partNumber": "MGKR4B/A"
+          },
+          "ML5M4B/A": {
+            "capacity": "",
+            "colorDisplay": "Red",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Red",
+            "partNumber": "ML5M4B/A"
           }
         },
         "url": "https://www.apple.com/uk/shop/buy-homepod/homepod-mini"
@@ -2504,6 +2882,20 @@
             },
             "name": "HomePod mini 2 Pink",
             "partNumber": "MGKR4AM/A"
+          },
+          "ML5M4AM/A": {
+            "capacity": "",
+            "colorDisplay": "Red",
+            "colorKey": "product_red",
+            "dimensionScreensize": "",
+            "family": "homepodmini",
+            "familyName": "HomePod mini 2",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homepod"
+            },
+            "name": "HomePod mini 2 Red",
+            "partNumber": "ML5M4AM/A"
           }
         },
         "url": "https://www.apple.com/us/shop/buy-homepod/homepod-mini"

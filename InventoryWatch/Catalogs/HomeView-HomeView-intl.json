@@ -1,0 +1,619 @@
+{
+  "_meta": {
+    "family": "homeview",
+    "generated_at": "2026-12-05T18:23:43.558392+00:00",
+    "regions_scraped": 33,
+    "scraper_version": "1.0",
+    "token": "apple-homeview"
+  },
+  "country_mappings": {
+    "au": {
+      "localization": {
+        "token_display": {
+          "apple-homeview": "HomeView"
+        }
+      },
+      "shop_paths": {
+        "apple-homeview": "shop/buy-home/apple-homeview"
+      }
+    },
+    "ca": {
+      "localization": {
+        "token_display": {
+          "apple-homeview": "HomeView"
+        }
+      },
+      "shop_paths": {
+        "apple-homeview": "shop/buy-home/apple-homeview"
+      }
+    },
+    "in": {
+      "localization": {
+        "token_display": {
+          "apple-homeview": "HomeView"
+        }
+      },
+      "shop_paths": {
+        "apple-homeview": "shop/buy-home/apple-homeview"
+      }
+    },
+    "sg": {
+      "localization": {
+        "token_display": {
+          "apple-homeview": "HomeView"
+        }
+      },
+      "shop_paths": {
+        "apple-homeview": "shop/buy-home/apple-homeview"
+      }
+    },
+    "uk": {
+      "localization": {
+        "token_display": {
+          "apple-homeview": "HomeView"
+        }
+      },
+      "shop_paths": {
+        "apple-homeview": "shop/buy-home/apple-homeview"
+      }
+    },
+    "us": {
+      "localization": {
+        "token_display": {
+          "apple-homeview": "HomeView"
+        }
+      },
+      "shop_paths": {
+        "apple-homeview": "shop/buy-home/apple-homeview"
+      }
+    }
+  },
+  "discovered_models": {
+    "au": {
+      "apple-homeview": {
+        "skus": {
+          "MDH14X/A": {
+            "capacity": "",
+            "colorDisplay": "Silver",
+            "colorKey": "silver",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Silver",
+            "partNumber": "MDH14X/A"
+          },
+          "MDH24X/A": {
+            "capacity": "",
+            "colorDisplay": "Space Grey",
+            "colorKey": "space_gray",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Space Grey",
+            "partNumber": "MDH24X/A"
+          },
+          "MDH34X/A": {
+            "capacity": "",
+            "colorDisplay": "Starlight",
+            "colorKey": "starlight",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Starlight",
+            "partNumber": "MDH34X/A"
+          },
+          "MDH44X/A": {
+            "capacity": "",
+            "colorDisplay": "Rose Pink",
+            "colorKey": "rosepink",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Rose Pink",
+            "partNumber": "MDH44X/A"
+          },
+          "MDV64ZP/A": {
+            "capacity": "",
+            "colorDisplay": "Silver",
+            "colorKey": "silver",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Wall Mounted Silver",
+            "partNumber": "MDV64ZP/A"
+          },
+          "MDV74ZP/A": {
+            "capacity": "",
+            "colorDisplay": "Space Grey",
+            "colorKey": "space_gray",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Wall Mounted Space Grey",
+            "partNumber": "MDV74ZP/A"
+          }
+        },
+        "url": "https://www.apple.com/au/shop/buy-home/apple-homeview"
+      }
+    },
+    "ca": {
+      "apple-homeview": {
+        "skus": {
+          "MDH14VC/A": {
+            "capacity": "",
+            "colorDisplay": "Silver",
+            "colorKey": "silver",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Silver",
+            "partNumber": "MDH14VC/A"
+          },
+          "MDH24VC/A": {
+            "capacity": "",
+            "colorDisplay": "Space Grey",
+            "colorKey": "space_gray",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Space Grey",
+            "partNumber": "MDH24VC/A"
+          },
+          "MDH34VC/A": {
+            "capacity": "",
+            "colorDisplay": "Starlight",
+            "colorKey": "starlight",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Starlight",
+            "partNumber": "MDH34VC/A"
+          },
+          "MDH44VC/A": {
+            "capacity": "",
+            "colorDisplay": "Rose Pink",
+            "colorKey": "rosepink",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Rose Pink",
+            "partNumber": "MDH44VC/A"
+          },
+          "MDV64VC/A": {
+            "capacity": "",
+            "colorDisplay": "Silver",
+            "colorKey": "silver",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Wall Mounted Silver",
+            "partNumber": "MDV64VC/A"
+          },
+          "MDV74VC/A": {
+            "capacity": "",
+            "colorDisplay": "Space Grey",
+            "colorKey": "space_gray",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Wall Mounted Space Grey",
+            "partNumber": "MDV74VC/A"
+          }
+        },
+        "url": "https://www.apple.com/ca/shop/buy-home/apple-homeview"
+      }
+    },
+    "in": {
+      "apple-homeview": {
+        "skus": {
+          "MDH14HN/A": {
+            "capacity": "",
+            "colorDisplay": "Silver",
+            "colorKey": "silver",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Silver",
+            "partNumber": "MDH14HN/A"
+          },
+          "MDH24HN/A": {
+            "capacity": "",
+            "colorDisplay": "Space Grey",
+            "colorKey": "space_gray",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Space Grey",
+            "partNumber": "MDH24HN/A"
+          },
+          "MDH34HN/A": {
+            "capacity": "",
+            "colorDisplay": "Starlight",
+            "colorKey": "starlight",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Starlight",
+            "partNumber": "MDH34HN/A"
+          },
+          "MDH44HN/A": {
+            "capacity": "",
+            "colorDisplay": "Rose Pink",
+            "colorKey": "rosepink",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Rose Pink",
+            "partNumber": "MDH44HN/A"
+          },
+          "MDV64HN/A": {
+            "capacity": "",
+            "colorDisplay": "Silver",
+            "colorKey": "silver",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Wall Mounted Silver",
+            "partNumber": "MDV64HN/A"
+          },
+          "MDV74HN/A": {
+            "capacity": "",
+            "colorDisplay": "Space Grey",
+            "colorKey": "space_gray",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Wall Mounted Space Grey",
+            "partNumber": "MDV74HN/A"
+          }
+        },
+        "url": "https://www.apple.com/in/shop/buy-home/apple-homeview"
+      }
+    },
+    "sg": {
+      "apple-homeview": {
+        "skus": {
+          "MDH14ZP/A": {
+            "capacity": "",
+            "colorDisplay": "Silver",
+            "colorKey": "silver",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Silver",
+            "partNumber": "MDH14ZP/A"
+          },
+          "MDH24ZP/A": {
+            "capacity": "",
+            "colorDisplay": "Space Grey",
+            "colorKey": "space_gray",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Space Grey",
+            "partNumber": "MDH24ZP/A"
+          },
+          "MDH34ZP/A": {
+            "capacity": "",
+            "colorDisplay": "Starlight",
+            "colorKey": "starlight",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Starlight",
+            "partNumber": "MDH34ZP/A"
+          },
+          "MDH44ZP/A": {
+            "capacity": "",
+            "colorDisplay": "Rose Pink",
+            "colorKey": "rosepink",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Rose Pink",
+            "partNumber": "MDH44ZP/A"
+          },
+          "MDV64ZP/A": {
+            "capacity": "",
+            "colorDisplay": "Silver",
+            "colorKey": "silver",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Wall Mounted Silver",
+            "partNumber": "MDV64ZP/A"
+          },
+          "MDV74ZP/A": {
+            "capacity": "",
+            "colorDisplay": "Space Grey",
+            "colorKey": "space_gray",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Wall Mounted Space Grey",
+            "partNumber": "MDV74ZP/A"
+          }
+        },
+        "url": "https://www.apple.com/sg/shop/buy-home/apple-homeview"
+      }
+    },
+    "uk": {
+      "apple-homeview": {
+        "skus": {
+          "MDH14B/A": {
+            "capacity": "",
+            "colorDisplay": "Silver",
+            "colorKey": "silver",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Silver",
+            "partNumber": "MDH14B/A"
+          },
+          "MDH24B/A": {
+            "capacity": "",
+            "colorDisplay": "Space Grey",
+            "colorKey": "space_gray",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Space Grey",
+            "partNumber": "MDH24B/A"
+          },
+          "MDH34B/A": {
+            "capacity": "",
+            "colorDisplay": "Starlight",
+            "colorKey": "starlight",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Starlight",
+            "partNumber": "MDH34B/A"
+          },
+          "MDH44B/A": {
+            "capacity": "",
+            "colorDisplay": "Rose Pink",
+            "colorKey": "rosepink",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Rose Pink",
+            "partNumber": "MDH44B/A"
+          },
+          "MDV64ZD/A": {
+            "capacity": "",
+            "colorDisplay": "Silver",
+            "colorKey": "silver",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Wall Mounted Silver",
+            "partNumber": "MDV64ZD/A"
+          },
+          "MDV74ZD/A": {
+            "capacity": "",
+            "colorDisplay": "Space Grey",
+            "colorKey": "space_gray",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Wall Mounted Space Grey",
+            "partNumber": "MDV74ZD/A"
+          }
+        },
+        "url": "https://www.apple.com/uk/shop/buy-home/apple-homeview"
+      }
+    },
+    "us": {
+      "apple-homeview": {
+        "skus": {
+          "MDH14LL/A": {
+            "capacity": "",
+            "colorDisplay": "Silver",
+            "colorKey": "silver",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Silver",
+            "partNumber": "MDH14LL/A"
+          },
+          "MDH24LL/A": {
+            "capacity": "",
+            "colorDisplay": "Space Gray",
+            "colorKey": "space_gray",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Space Gray",
+            "partNumber": "MDH24LL/A"
+          },
+          "MDH34LL/A": {
+            "capacity": "",
+            "colorDisplay": "Starlight",
+            "colorKey": "starlight",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Starlight",
+            "partNumber": "MDH34LL/A"
+          },
+          "MDH44LL/A": {
+            "capacity": "",
+            "colorDisplay": "Rose Pink",
+            "colorKey": "rosepink",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Rose Pink",
+            "partNumber": "MDH44LL/A"
+          },
+          "MDV64LL/A": {
+            "capacity": "",
+            "colorDisplay": "Silver",
+            "colorKey": "silver",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Wall Mounted Silver",
+            "partNumber": "MDV64LL/A"
+          },
+          "MDV74LL/A": {
+            "capacity": "",
+            "colorDisplay": "Space Gray",
+            "colorKey": "space_gray",
+            "dimensionScreensize": "",
+            "family": "homeview",
+            "familyName": "Apple HomeView",
+            "metadata": {
+              "isRealPartNumber": true,
+              "sourcePage": "homeview"
+            },
+            "name": "Apple HomeView Wall Mounted Space Gray",
+            "partNumber": "MDV74LL/A"
+          }
+        },
+        "url": "https://www.apple.com/us/shop/buy-home/apple-homeview"
+      }
+    }
+  }
+}
