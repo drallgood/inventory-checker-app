@@ -395,6 +395,7 @@ struct SettingsView: View {
                 Spacer()
                 Text(selectedDisplayName).foregroundColor(.secondary)
             }
+#if DEBUG
             // PDP base preview resolved from scraped JSON
             if let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()] {
                 let pdpBase = SKUDataLoader().phonePDPBaseURL(for: country, sourcePage: preferredPhoneToken)
@@ -407,6 +408,7 @@ struct SettingsView: View {
                         .truncationMode(.middle)
                 }
             }
+#endif
             Picker("", selection: $preferredPhoneToken) {
                 ForEach(availablePhoneTokens, id: \.self) { token in
                     let label = sanitizeModelTitle(phoneTokenNames[token] ?? token)
@@ -430,6 +432,7 @@ struct SettingsView: View {
                 Spacer()
                 Text(selectedMacDisplayName).foregroundColor(.secondary)
             }
+#if DEBUG
             if let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()] {
                 let pdpBase = JSONCatalogMac.pdpBaseURL(for: country, sourcePage: preferredMacToken)
                 HStack(spacing: 8) {
@@ -441,6 +444,7 @@ struct SettingsView: View {
                         .truncationMode(.middle)
                 }
             }
+#endif
             Picker("", selection: $preferredMacToken) {
                 ForEach(availableMacTokens, id: \.self) { token in
                     Text(macTokenNames[token] ?? token).tag(token)
@@ -463,6 +467,7 @@ struct SettingsView: View {
                 Spacer()
                 Text(selectediPadDisplayName).foregroundColor(.secondary)
             }
+#if DEBUG
             if let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()] {
                 let pdpBase = JSONCatalogiPad.pdpBaseURL(for: country, sourcePage: preferrediPadToken)
                 HStack(spacing: 8) {
@@ -474,6 +479,7 @@ struct SettingsView: View {
                         .truncationMode(.middle)
                 }
             }
+#endif
             Picker("", selection: $preferrediPadToken) {
                 ForEach(availableiPadTokens, id: \.self) { token in
                     Text(iPadTokenNames[token] ?? token).tag(token)
@@ -496,6 +502,7 @@ struct SettingsView: View {
                 Spacer()
                 Text(selectedAirPodsDisplayName).foregroundColor(.secondary)
             }
+#if DEBUG
             if let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()] {
                 let pdpBase = JSONCatalogAirPods.pdpBaseURL(for: country, sourcePage: preferredAirPodsToken)
                 HStack(spacing: 8) {
@@ -507,6 +514,7 @@ struct SettingsView: View {
                         .truncationMode(.middle)
                 }
             }
+#endif
             Picker("", selection: $preferredAirPodsToken) {
                 ForEach(availableAirPodsTokens, id: \.self) { token in
                     Text(airpodsTokenNames[token] ?? token).tag(token)
@@ -529,6 +537,7 @@ struct SettingsView: View {
                 Spacer()
                 Text(selectedHomePodDisplayName).foregroundColor(.secondary)
             }
+#if DEBUG
             if let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()] {
                 let pdpBase = JSONCatalogHomePod.pdpBaseURL(for: country, sourcePage: preferredHomePodToken)
                 HStack(spacing: 8) {
@@ -540,6 +549,7 @@ struct SettingsView: View {
                         .truncationMode(.middle)
                 }
             }
+#endif
             Picker("", selection: $preferredHomePodToken) {
                 ForEach(availableHomePodTokens, id: \.self) { token in
                     Text(homepodTokenNames[token] ?? token).tag(token)
@@ -562,6 +572,7 @@ struct SettingsView: View {
                 Spacer()
                 Text(selectedAVPDisplayName).foregroundColor(.secondary)
             }
+#if DEBUG
             if let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()] {
                 let pdpBase = JSONCatalogAVP.pdpBaseURL(for: country, sourcePage: preferredAVPToken)
                 HStack(spacing: 8) {
@@ -573,6 +584,7 @@ struct SettingsView: View {
                         .truncationMode(.middle)
                 }
             }
+#endif
             Picker("", selection: $preferredAVPToken) {
                 ForEach(availableAVPTokens, id: \.self) { token in
                     Text(avpTokenNames[token] ?? token).tag(token)
@@ -595,6 +607,7 @@ struct SettingsView: View {
                 Spacer()
                 Text(selectedAppleTVDisplayName).foregroundColor(.secondary)
             }
+#if DEBUG
             if let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()] {
                 let pdpBase = JSONCatalogAppleTV.pdpBaseURL(for: country, sourcePage: preferredAppleTVToken)
                 HStack(spacing: 8) {
@@ -606,6 +619,7 @@ struct SettingsView: View {
                         .truncationMode(.middle)
                 }
             }
+#endif
             Picker("", selection: $preferredAppleTVToken) {
                 ForEach(availableAppleTVTokens, id: \.self) { token in
                     Text(appleTVTokenNames[token] ?? token).tag(token)
@@ -628,6 +642,7 @@ struct SettingsView: View {
                 Spacer()
                 Text(selectedHomeViewDisplayName).foregroundColor(.secondary)
             }
+#if DEBUG
             if let country = Countries[preferredCountry] ?? Countries[preferredCountry.uppercased()] {
                 let pdpBase = JSONCatalogHomeView.pdpBaseURL(for: country, sourcePage: preferredHomeViewToken)
                 HStack(spacing: 8) {
@@ -639,6 +654,7 @@ struct SettingsView: View {
                         .truncationMode(.middle)
                 }
             }
+#endif
             Picker("", selection: $preferredHomeViewToken) {
                 ForEach(availableHomeViewTokens, id: \.self) { token in
                     Text(homeViewTokenNames[token] ?? token).tag(token)
