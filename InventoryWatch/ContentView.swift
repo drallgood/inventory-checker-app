@@ -277,6 +277,21 @@ struct ContentView: View {
                 categoryURL: { JSONCatalogAVP.pdpBaseURL(for: country, sourcePage: search.token) },
                 showPDPPreview: false
             )
+        case .appletv:
+            ProductAvailabilityList(
+                country: country,
+                token: search.token,
+                emptyTokenMessage: "Select an Apple TV Model in Settings.",
+                skuData: loader.appleTVSKUData(forToken: search.token, country: country),
+                availableSkus: availableSkus,
+                pickupInfo: pickupInfo,
+                preferredSKUs: preferredSkus,
+                customSku: search.customSkuData?.sku,
+                customSkuNickname: search.customSkuData?.nickname,
+                productURL: { _ in nil },
+                categoryURL: { JSONCatalogAppleTV.pdpBaseURL(for: country, sourcePage: search.token) },
+                showPDPPreview: false
+            )
         }
     }
 
@@ -297,6 +312,8 @@ struct ContentView: View {
             name = displayNameForHomePodToken(token: search.token, country: country)
         case .avp:
             name = displayNameForAVPToken(token: search.token, country: country)
+        case .appletv:
+            name = displayNameForAppleTVToken(token: search.token, country: country)
         }
         return search.family.searchDisplayName(
             modelName: name ?? search.token.replacingOccurrences(of: "-", with: " ").capitalized
@@ -353,5 +370,11 @@ private func displayNameForHomePodToken(token: String, country: Country) -> Stri
 @MainActor
 private func displayNameForAVPToken(token: String, country: Country) -> String? {
     JSONCatalogAVP.tokenDisplayName(for: country, sourcePage: token)
+        ?? token.replacingOccurrences(of: "-", with: " ").capitalized
+}
+
+@MainActor
+private func displayNameForAppleTVToken(token: String, country: Country) -> String? {
+    JSONCatalogAppleTV.tokenDisplayName(for: country, sourcePage: token)
         ?? token.replacingOccurrences(of: "-", with: " ").capitalized
 }

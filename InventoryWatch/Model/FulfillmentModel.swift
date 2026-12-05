@@ -367,6 +367,7 @@ actor FulfillmentModel {
         case .airpods: return await skuDataLoader.airpodsSKUData(forToken: search.token, country: country)
         case .homepod: return await skuDataLoader.homepodSKUData(forToken: search.token, country: country)
         case .avp: return await skuDataLoader.avpSKUData(forToken: search.token, country: country)
+        case .appletv: return await skuDataLoader.appleTVSKUData(forToken: search.token, country: country)
         }
     }
 

@@ -1,6 +1,6 @@
 # InventoryWatch
 
-macOS app to monitor Apple Store pickup availability for iPhone, Apple Watch, Mac, iPad, AirPods, HomePod, and Apple Vision Pro.
+macOS app to monitor Apple Store pickup availability for iPhone, Apple Watch, Mac, iPad, AirPods, HomePod, Apple Vision Pro, and Apple TV.
 
 > **Originally created by [Worth Baker](https://github.com/worthbak) (@worthbak).**
 > The project was handed over to [@drallgood](https://github.com/drallgood) for continued
@@ -13,7 +13,7 @@ macOS app to monitor Apple Store pickup availability for iPhone, Apple Watch, Ma
 - Multiple saved searches, each with its own country and store
 - Master-detail search settings with immediate saving, plus separate inventory results for each search
 - Per-country store selection (35+ countries, including multi-language stores in Belgium and Switzerland)
-- Per-model token selection for all Apple product families (iPhone, iPad, Mac, Apple Watch, AirPods, HomePod, Apple Vision Pro)
+- Per-model token selection for all Apple product families (iPhone, iPad, Mac, Apple Watch, AirPods, HomePod, Apple Vision Pro, Apple TV)
 - Configurable update intervals with notifications
 - Automatic app update checks and signed update installation through Sparkle
 - Stable and beta update channels
@@ -184,7 +184,7 @@ python3 scrape_models.py --family ipad --all-models
 python3 scrape_models.py --family mac --all-models --countries US,UK,DE
 ```
 
-Available families: `iphone`, `watch`, `mac`, `ipad`, `airpods`, `homepod`, `avp`
+Available families: `iphone`, `watch`, `mac`, `ipad`, `airpods`, `homepod`, `avp`, `appletv`
 
 Or use the convenience script to scrape all families at once:
 ```bash
@@ -192,6 +192,14 @@ bash scrape_all.sh
 ```
 
 Configuration is in `scraper_config.json` (regions, categories, model variants, families). See [Scraper Config Reference](#scraper-config-reference) below.
+
+After scraping, check the catalogs before committing:
+```bash
+python3 validate_catalogs.py
+```
+It fails on region loss against the committed catalog, failed-region metadata, and scrape junk
+in names or capacities (leftover HTML markup, a stray `n` after a size such as `256 GBn`, or a
+product title leaked into another product's name).
 
 ### Scrape store data
 

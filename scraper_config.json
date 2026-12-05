@@ -239,6 +239,11 @@
     {
       "family": "avp",
       "entrypoints": ["shop/buy-vision"]
+    },
+    {
+      "family": "appletv",
+      "entrypoints": ["shop/buy-tv/apple-tv-4k"],
+      "manual_tokens": ["apple-tv-4k"]
     }
   ],
   "model_variants": {
@@ -413,6 +418,18 @@
       "post_filter_keep_minimal": true,
       "bto_extraction": false,
       "handler": "AVPHandler"
+    },
+    "appletv": {
+      "display_name": "Apple TV",
+      "file_prefix": "AppleTV",
+      "part_number_prefix": null,
+      "retry_full_price": false,
+      "skip_screensize_extraction": false,
+      "prune_keep_incomplete": true,
+      "prune_keep_regional_name": true,
+      "post_filter_keep_minimal": true,
+      "bto_extraction": false,
+      "handler": "AppleTVHandler"
     }
   },
   "token_display_overrides": {

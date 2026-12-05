@@ -21,6 +21,7 @@ actor SKUDataLoader {
             let airpodsToken = defaultsManager.preferredAirPodsToken
             let homepodToken = defaultsManager.preferredHomePodToken
             let avpToken = defaultsManager.preferredAVPToken
+            let appleTVToken = defaultsManager.preferredAppleTVToken
 
             if family.isWatch, !watchToken.isEmpty,
                let data = await watchSKUData(forToken: watchToken, country: country) {
@@ -42,6 +43,9 @@ actor SKUDataLoader {
                 return data
             } else if family.isAVP, !avpToken.isEmpty,
                       let data = await avpSKUData(forToken: avpToken, country: country) {
+                return data
+            } else if family.isAppleTV, !appleTVToken.isEmpty,
+                      let data = await appleTVSKUData(forToken: appleTVToken, country: country) {
                 return data
             } else {
                 return SKUData(orderedSKUs: [], lookup: [:])
@@ -288,6 +292,25 @@ actor SKUDataLoader {
 
     @MainActor func avpSKUData(forToken token: String, country: Country) -> SKUData? {
         guard let dict = JSONCatalogAVP.categoryData(for: country, sourcePage: token) else { return nil }
+        let normalized: [(String, ProductMetadata)] = dict.map { (key, meta) in
+            let sku = meta.partNumber ?? key
+            return (sku, meta)
+        }
+        let valid = normalized.filter { (sku, meta) in
+            if let isReal = meta.metadata?.isRealPartNumber { return isReal }
+            if sku.range(of: "^[A-Z0-9]{4,8}[A-Z]{1,3}/[A-Z]$", options: .regularExpression) != nil { return true }
+            if sku.range(of: "^[A-Z0-9]{3,6}$", options: .regularExpression) != nil { return true }
+            return false
+        }
+        let orderedSKUs = valid.map { $0.0 }.sorted()
+        let skuLookup = valid.reduce(into: [String: String]()) { result, tuple in
+            result[tuple.0] = buildLocalizedProductName(from: tuple.1)
+        }
+        return SKUData(orderedSKUs: orderedSKUs, lookup: skuLookup)
+    }
+
+    @MainActor func appleTVSKUData(forToken token: String, country: Country) -> SKUData? {
+        guard let dict = JSONCatalogAppleTV.categoryData(for: country, sourcePage: token) else { return nil }
         let normalized: [(String, ProductMetadata)] = dict.map { (key, meta) in
             let sku = meta.partNumber ?? key
             return (sku, meta)

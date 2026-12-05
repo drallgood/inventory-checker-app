@@ -13,6 +13,7 @@ struct ProductFamilyTests {
         #expect(cases.contains(.airpods), "allCases should contain airpods")
         #expect(cases.contains(.homepod), "allCases should contain homepod")
         #expect(cases.contains(.avp), "allCases should contain avp")
+        #expect(cases.contains(.appletv), "allCases should contain appletv")
     }
 
     @Test func displayNameReturnsExpectedValues() {
@@ -23,6 +24,7 @@ struct ProductFamilyTests {
         #expect(ProductFamily.airpods.displayName == "AirPods")
         #expect(ProductFamily.homepod.displayName == "HomePod")
         #expect(ProductFamily.avp.displayName == "Apple Vision Pro")
+        #expect(ProductFamily.appletv.displayName == "Apple TV")
     }
 
     @Test func searchDisplayNameDoesNotRepeatFamily() {
@@ -41,7 +43,7 @@ struct ProductFamilyTests {
     }
 
     @Test func isPropertiesAreMutuallyExclusive() {
-        let all: [ProductFamily] = [.watch, .iphone, .mac, .ipad, .airpods, .homepod, .avp]
+        let all: [ProductFamily] = [.watch, .iphone, .mac, .ipad, .airpods, .homepod, .avp, .appletv]
         for family in all {
             var count = 0
             if family.isWatch { count += 1 }
@@ -51,6 +53,7 @@ struct ProductFamilyTests {
             if family.isAirPods { count += 1 }
             if family.isHomePod { count += 1 }
             if family.isAVP { count += 1 }
+            if family.isAppleTV { count += 1 }
             #expect(count == 1, "\(family) should have exactly one isX property true")
         }
     }

@@ -73,6 +73,7 @@ final class ViewModel: ObservableObject {
         case .airpods: token = defaults.preferredAirPodsToken
         case .homepod: token = defaults.preferredHomePodToken
         case .avp: token = defaults.preferredAVPToken
+        case .appletv: token = defaults.preferredAppleTVToken
         }
         guard token.isEmpty == false else { return nil }
         return SearchConfiguration(

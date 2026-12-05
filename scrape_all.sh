@@ -1,12 +1,12 @@
 #!/bin/bash
 # Full scrape of every product family.
 #
-# Families run *sequentially* (not in parallel): launching all 7 families at once
-# bursts ~230 requests at Apple and reliably triggers Akamai 541 bot-blocking,
+# Families run *sequentially* (not in parallel): launching all families at once
+# bursts hundreds of requests at Apple and reliably triggers Akamai 541 bot-blocking,
 # which silently drops whole regions from the generated catalogs.
 set -uo pipefail
 
-FAMILIES=(iphone watch mac ipad airpods homepod avp)
+FAMILIES=(iphone watch mac ipad airpods homepod avp appletv)
 FAILED=0
 
 mkdir -p logs
