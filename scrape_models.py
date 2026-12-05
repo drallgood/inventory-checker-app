@@ -88,6 +88,18 @@ def _leaked_title(family: str) -> bool:
     return ' - ' in family or 'applecare' in family.lower()
 
 
+def _base_family_from_title(title: str) -> str:
+    """Recover the base family name from a page's product-card title, e.g.
+    "iPad Wi-Fi 128GB - Blue" -> "iPad" and
+    "iPad mini Wi-Fi 256GB with nano-texture glass - Starlight" -> "iPad mini".
+    Used as a last resort when a region has no clean family name at all (every SKU carries the title,
+    as on the base iPad and iPad mini pages)."""
+    t = re.split(r'\s+-\s+', title, maxsplit=1)[0]
+    t = re.split(r'\s+(?=Wi[\u2010\u2011-]?Fi\b|\bCellular\b)', t, maxsplit=1)[0]
+    t = re.split(r'\s+(?=\d+\s?(?:GB|TB)\b)', t, maxsplit=1)[0]
+    return t.strip()
+
+
 # Thai, kana, CJK and Hangul. The name-only leak check below runs only for family names containing one
 # of these, so a Latin-script name with "Wi‑Fi" or "Hermès" (non-ASCII, but Latin) is not treated as a leak.
 _NON_LATIN = re.compile(r'[\u0e00-\u0e7f\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff\uac00-\ud7af]')
@@ -128,6 +140,8 @@ def repair_leaked_titles(skus: Dict[str, dict], fallback: Dict[str, str] | None 
         size = (v.get('dimensionScreensize') or '').strip()
         if family and _leaked_title(family):
             usual = local.get(size) or fallback.get(size) or local.get('') or fallback.get('')
+            if not usual:
+                usual = _base_family_from_title(family)
             if name.startswith(family):
                 tail = name[len(family):].strip()
             elif not _leaked_title(name):
