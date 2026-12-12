@@ -43,6 +43,7 @@ TWO_DIGITS = re.compile(r'(?<![\dA-Za-z.])(\d{2})(?![\dA-Za-z.])')
 def text_problems(catalog: dict) -> list:
     """SKU text the scraper should have cleaned, as "region part: issue" strings."""
     found = []
+    is_iphone = str((catalog.get("_meta") or {}).get("family") or "").lower() == "iphone"
     for region, by_token in (catalog.get("discovered_models") or {}).items():
         for model in (by_token or {}).values():
             for part, sku in ((model or {}).get("skus") or {}).items():
@@ -69,6 +70,11 @@ def text_problems(catalog: dict) -> list:
                 # An EU energy label's PDF title ("Produktinformationsblad PDF, iPad") taken as the name.
                 if re.search(r"\bPDF\b", family + " " + (sku.get("name") or "")):
                     found.append(f"{region} {part}: a PDF's title in familyName/name {family!r}")
+                # An iPhone familyName that lost its brand ("Phone Duo", bare "Duo").
+                # Mirrors IPhoneHandler.post_process_output: same catalog family and the
+                # same names that pass the "unknown" sentinel and brand checks.
+                if is_iphone and family and family.lower() != "unknown" and "iphone" not in family.lower():
+                    found.append(f"{region} {part}: iPhone familyName missing the brand: {family!r}")
     found += _duplicate_names(catalog) + _connectivity_vs_us(catalog)
     return found
 

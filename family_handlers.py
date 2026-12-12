@@ -781,6 +781,50 @@ class IPhoneHandler(FamilyHandler):
             print(f"[debug][iphone] Translated {applied} color(s) from page data")
         return skus
 
+    @staticmethod
+    def _ensure_iphone_brand(name: str) -> str:
+        """Return `name` with the iPhone brand intact.
+
+        Apple's per-region product data is inconsistent for newer models: the
+        iPhone Duo arrives as "Phone Duo" (leading "i" dropped) or as a bare
+        "Duo". Only the brand word is repaired, so the model part and per-model
+        distinctions ("iPhone 18 Pro" vs "iPhone 18 Pro Max") are preserved.
+        """
+        low = name.lower()
+        if low.startswith('iphone'):
+            return 'iPhone' + name[len('iphone'):]
+        if low.startswith('phone'):
+            return 'iPhone' + name[len('phone'):]
+        if 'iphone' in low:
+            # Already carries the brand elsewhere ("Apple iPhone 16"): leave it alone.
+            return name
+        return f'iPhone {name}'
+
+    def post_process_output(self, skus: dict, family: str) -> dict:
+        """Normalize iPhone familyNames so they carry the "iPhone" brand.
+
+        Only SKUs that belong to the iPhone family (or lack a family) are
+        touched, and the app's "unknown" no-name sentinel is left intact.
+        """
+        fixed: Dict[str, dict] = {}
+        repaired = 0
+        for sku, md in (skus or {}).items():
+            if not isinstance(md, dict):
+                fixed[sku] = md
+                continue
+            md2 = dict(md)
+            name = (md2.get('familyName') or '').strip()
+            fam = str(md2.get('family') or '').lower()
+            if name and name.lower() != 'unknown' and (not fam or fam.startswith('iphone')):
+                branded = self._ensure_iphone_brand(name)
+                if branded != name:
+                    repaired += 1
+                    md2['familyName'] = branded
+            fixed[sku] = md2
+        if repaired:
+            print(f"[debug][iphone] Restored iPhone brand in {repaired} familyName(s)")
+        return fixed
+
     def validate(self, skus: dict, html: str, region_code: str,
                  family: str, token: str) -> None:
         if not skus or not html:

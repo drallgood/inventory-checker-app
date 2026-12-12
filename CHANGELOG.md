@@ -32,6 +32,7 @@
   - The product name search skips EU energy labels, whose titles are a PDF's ("Produktinformationsblad PDF, iPad"); iPad names now include the chip in every country.
   - Soft hyphens and direction marks are removed from names and colors.
   - `validate_catalogs.py` also fails on scrape junk in SKU text: page markup, a capacity that is more than a size, a stray "n" after a size, another page's or a PDF's title in a name, an iPad named with the other screen size, two parts in one region with the same name, and an iPad's Wi-Fi/Cellular disagreeing with the US name for the same configuration.
+- iPhone model names keep their brand when a region's page drops it. Apple's product data for newer models is inconsistent — the iPhone Duo came through as "Phone Duo" or a bare "Duo" — so the scraper restores the missing "iPhone" in each model name, and `validate_catalogs.py` flags an iPhone name that has lost its brand.
 
 ## 3.0.0
 
